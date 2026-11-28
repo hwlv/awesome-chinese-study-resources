@@ -7,7 +7,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（4,526 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（4,626 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -21,6 +21,52 @@
 
 ---
 
+## 2026-11-28 本期精选新增（+100 条 · 3.31 TB · 影视动漫与视频课扩容专场）
+
+> 完整今日新增归档页（含二级目录预览）：**[2026-11-28 每日精选汇总](https://pan.fullday.cn/daily/2026-11-28/)**
+
+- **[电影纪录片]** [克里斯托弗·诺兰经典电影 4K 高清合集（中英字幕典藏） (143 GB)](https://pan.fullday.cn/r/christopher-nolan-films-4k-pack-13a652ef/)
+- **[电影纪录片]** [诺兰《星际穿越》Interstellar (2014) 4K REMUX 杜比视界原盘（国英双音轨·全景声） (26.1 GB)](https://pan.fullday.cn/r/interstellar-2014-4k-remux-dv-007f03b3/)
+- **[电影纪录片]** [王家卫经典电影全集 12 部 4K/1080P 蓝光收藏版（国英粤三语音轨·简繁字幕） (136 GB)](https://pan.fullday.cn/r/wong-kar-wai-12-films-4k-bluray-4042ea58/)
+- **[电影纪录片]** [丹尼斯·维伦纽瓦《沙丘》1–2 部 4K REMUX 杜比视界原盘合集（国英全景声） (147 GB)](https://pan.fullday.cn/r/dune-1-2-4k-remux-dolby-vision-752648be/)
+- **[电影纪录片]** [《黑客帝国》1–4 部全系列 4K HDR 收藏合集（国英音轨·内封多条特效字幕） (21.0 GB)](https://pan.fullday.cn/r/the-matrix-1-4-4k-hdr-collection-1ac0618c/)
+- **[电影纪录片]** [科波拉影史传奇《教父》1–3 部完整三部曲高清收藏合集（The Godfather） (27.0 GB)](https://pan.fullday.cn/r/the-godfather-1-3-trilogy-hd-dc72fef1/)
+- **[电影纪录片]** [BBC 纪录片《史前星球》第 1–2 季 4K HDR 高码率全集（特效中英双字） (98.6 GB)](https://pan.fullday.cn/r/bbc-prehistoric-planet-s1-s2-4k-8f6c21d5/)
+- **[电影纪录片]** [BBC《冰冻星球》Frozen Planet (2011) 1080P 蓝光原盘 REMUX 全 7 集（国英多音轨） (107 GB)](https://pan.fullday.cn/r/bbc-frozen-planet-2011-remux-37bc1bec/)
+- **[电影纪录片]** [精选 11 部 4K 超高清自然与人文纪录片大合集（双语字幕） (205 GB)](https://pan.fullday.cn/r/eleven-4k-documentaries-bilingual-0ec55012/)
+- **[电影纪录片]** [豆瓣 9.7 分历史纪录片《河西走廊》4K HDR10 杜比全景声高清全集 (22.1 GB)](https://pan.fullday.cn/r/hexi-corridor-4k-hdr-documentary-04f8dfb7/)
+- **[电影纪录片]** [陈晓卿高分美食纪录片《风味人间》第 1–5 季全集高清合集 (65.7 GB)](https://pan.fullday.cn/r/flavorful-origins-s1-s5-doc-d778204a/)
+- **[电影纪录片]** [HBO 豆瓣 9.6 战争史诗美剧《兄弟连》Band of Brothers (2001) 1080P REMUX 全 10 集 (177 GB)](https://pan.fullday.cn/r/band-of-brothers-2001-1080p-remux-e83dbd54/)
+- **[电影纪录片]** [BBC 英剧神作《神探夏洛克》1–4 季 1080P 原盘压制版（国粤英三音轨·双语特效字幕） (120 GB)](https://pan.fullday.cn/r/sherlock-bbc-s1-s4-1080p-bluray-181e0b7c/)
+- **[电影纪录片]** [烧脑科幻神剧《暗黑》Dark 第 1–3 季完结 4K 高码率合集（杜比全景声·多字幕） (125 GB)](https://pan.fullday.cn/r/dark-netflix-s1-s3-4k-atmos-5617cd8e/)
+- **[动漫漫画]** [《灌篮高手》终极收藏大合集（4K 修复动画 + 剧场版 + 特别篇 + 原著漫画） (134 GB)](https://pan.fullday.cn/r/slam-dunk-4k-ultimate-boxset-58125dcd/)
+- **[动漫漫画]** [《英雄联盟：双城之战》Arcane 第 1–2 季完结 4K 收藏版（内封多语字幕） (125 GB)](https://pan.fullday.cn/r/arcane-lol-s1-s2-4k-complete-cb0c9af5/)
+- **[动漫漫画]** [新海诚全系列高分动画电影收藏合集（铃芽之旅 / 天气之子 / 秒速五厘米等） (125 GB)](https://pan.fullday.cn/r/makoto-shinkai-films-collection-a8138bea/)
+- **[动漫漫画]** [脑洞科幻美漫神作《瑞克和莫蒂》第 1–9 季全集高清收藏版 (206 GB)](https://pan.fullday.cn/r/rick-and-morty-s1-s9-complete-29ed2216/)
+- **[动漫漫画]** [豆瓣 9.4 科幻神作《命运石之门》Steins;Gate 动画 + 剧场版 + 漫画全集 (67.2 GB)](https://pan.fullday.cn/r/steins-gate-complete-anime-manga-9401a486/)
+- **[动漫漫画]** [《咒术回战》第 1–3 季 + 剧场版动画全集（61 个高清视频） (43.1 GB)](https://pan.fullday.cn/r/jujutsu-kaisen-s1-s3-movie-anime-701145e2/)
+- **[AI与软件]** [尚硅谷 2026 Java 全栈与 Python AI 智能体综合实战视频课 (33.8 GB)](https://pan.fullday.cn/r/atguigu-2026-java-python-ai-agent-417c5b40/)
+- **[AI与软件]** [秋叶《AI 智能体实战营》系统视频课：从零构建专属自动化 Agent (6.57 GB)](https://pan.fullday.cn/r/qiuye-ai-agent-bootcamp-video-278263c9/)
+- **[AI与软件]** [子木 AI《Coze 扣子智能体实战技能训练营》视频课程 (5.39 GB)](https://pan.fullday.cn/r/zimu-ai-coze-agent-bootcamp-2192a23e/)
+- **[AI与软件]** [SpringCloud + Netty 集群实战千万级高并发 IM 即时通讯系统（14 章完结视频课） (10.2 GB)](https://pan.fullday.cn/r/springcloud-netty-im-cluster-course-96049b08/)
+- **[AI与软件]** [51CTO《Kubernetes K8s 全栈技术讲解 + 企业级实战项目》高清视频课程 (12.0 GB)](https://pan.fullday.cn/r/51cto-k8s-fullstack-enterprise-video-2a63ed80/)
+- **[AI与软件]** [夏曹俊《C++ 微服务架构与安全云盘项目实训》硬核后端视频课 (16.4 GB)](https://pan.fullday.cn/r/cpp-microservices-cloud-drive-course-9ff6dddc/)
+- **[AI与软件]** [2024 最新版 Python 零基础到精通超高清全套 139 节视频教程（附课件与随堂代码） (31.9 GB)](https://pan.fullday.cn/r/python-2024-139-hd-video-course-05c6fa47/)
+- **[AI与软件]** [网络安全工程师高薪专业班系统实战视频课程（渗透测试与安全攻防） (20.3 GB)](https://pan.fullday.cn/r/cybersecurity-engineer-pro-video-efc1ffa2/)
+- **[设计素材]** [火星时代《虚幻引擎 UE 交互开发工程师》三维场景与实时渲染系统视频课 (97.7 GB)](https://pan.fullday.cn/r/unreal-engine-interactive-dev-video-2094b9e7/)
+- **[设计素材]** [特效小哥《AE 视频特效第一课》After Effects 创意合成实战视频教程 (51.2 GB)](https://pan.fullday.cn/r/texiaoxiaoge-ae-vfx-first-course-2b7f7232/)
+- **[设计素材]** [Adobe Premiere Pro 从零基础入门到影视剪辑大神 100 集完整视频教程 (9.68 GB)](https://pan.fullday.cn/r/premiere-pro-100-lessons-video-02bfc963/)
+- **[外语学习]** [《新概念英语》1–4 册全套高清教学视频 + 同步音频终极合集（80 GB） (80.7 GB)](https://pan.fullday.cn/r/new-concept-english-80gb-video-pack-def0ae87/)
+- **[外语学习]** [外教名师 English with Lucy 频道全套英式英语课程（305 集视频 + 文本字幕） (42.4 GB)](https://pan.fullday.cn/r/english-with-lucy-305-episodes-00ee5a87/)
+- **[教程考证]** [广州中医药大学·潘毅《中医基础理论》112 讲完整系统视频课程 (7.37 GB)](https://pan.fullday.cn/r/panyi-tcm-basic-theory-112-lectures-73f59163/)
+- **[教程考证]** [2026 考研政治·徐涛核心考案与全程系统精讲班视频课程 (5.87 GB)](https://pan.fullday.cn/r/kaoyan-politics-2026-xutao-course-ea9f9f4c/)
+- **[电子书刊]** [人民文学出版社《鲁迅全集》（2005 修订权威版·全 18 卷高清 PDF） (217 MB)](https://pan.fullday.cn/r/luxun-complete-works-18-vols-pdf-95fd3721/)
+- **[电子书刊]** [阴法鲁主编《古文观止译注（修订本）》博雅文渊阁精排典藏版（MOBI） (4.11 MB)](https://pan.fullday.cn/r/guwen-guanzhi-yinfalu-mobi-6bbd0fed/)
+- **[电子书刊]** [科幻宗师《阿西莫夫经典作品集》套装共 18 册全格式电子书（EPUB/AZW3/PDF） (45.6 MB)](https://pan.fullday.cn/r/asimov-classic-scifi-18-books-3f1738a9/)
+- **[音乐有声]** [陈奕迅 Eason 历年经典专辑无损音乐珍藏大合集（FLAC/WAV） (23.2 GB)](https://pan.fullday.cn/r/eason-chan-lossless-music-collection-3f9fd263/)
+- **[音乐有声]** [马伯庸《两京十五日》精品多人有声剧全 148 集完结（白夜剧场演播） (1.49 GB)](https://pan.fullday.cn/r/fifteen-days-two-capitals-audiobook-c7b04fcd/)
+
+---
 ## 2026-11-27 本期精选新增（+100 条 · 402 GB）
 
 > 完整今日新增归档页（含二级目录预览与夸克直链，含凌晨热搜缺口补采 29 条）：**[2026-11-27 每日精选汇总](https://pan.fullday.cn/daily/2026-11-27/)**

@@ -7,7 +7,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（4,626 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（4,726 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -21,6 +21,44 @@
 
 ---
 
+## 2026-11-29 本期精选新增（+100 条 · 2.82 TB · AI Agent 与 4K 影视动漫专场）
+
+> 完整今日新增归档页（含二级目录预览）：**[2026-11-29 每日精选汇总](https://pan.fullday.cn/daily/2026-11-29/)**
+
+- **[AI与软件]** [雷神雷丰阳《2026 Python 大模型 Agent 开发》全套系统视频课（含课件资料 · 96 GB） (96.0 GB)](https://pan.fullday.cn/r/leifengyang-2026-python-llm-agent-course-a192dd8f/)
+- **[AI与软件]** [九天菜菜《大模型与 AI Agent 开发实战》新课全套（含完整课件 · 83.7 GB） (83.7 GB)](https://pan.fullday.cn/r/jiutian-llm-ai-agent-dev-course-40efa6c0/)
+- **[AI与软件]** [51CTO《LangChain 大模型 AI 应用与多智能体实战开发》（50 节高清 + 源码课件 · 62 GB） (62.0 GB)](https://pan.fullday.cn/r/51cto-langchain-llm-multi-agent-course-205a5bd6/)
+- **[AI与软件]** [ShangGuiGu《大模型技术之 LangGraph 实战教程》（完整视频 + 笔记 + 代码 + 资料 · 16.2 GB） (16.2 GB)](https://pan.fullday.cn/r/shangguigu-langgraph-ai-agent-course-40f1b5ab/)
+- **[AI与软件]** [MuKe 实战《Java 转 AI：从 0 到 1 打通生产级 AI Agent 开发（Spring AI Alibaba Graph）》 (4.75 GB)](https://pan.fullday.cn/r/muke-java-springai-alibaba-graph-agent-632d4c33/)
+- **[AI与软件]** [HeiMa《SpringAI + DeepSeek 大模型应用开发实战视频教程》（26 讲高清 + 资料） (4.44 GB)](https://pan.fullday.cn/r/heima-springai-deepseek-ai-dev-course-10725672/)
+- **[AI与软件]** [JiKe《Dify 开发：AI Agent 智能体进阶实战视频教程》（48 讲高清 MP4 完结） (1.87 GB)](https://pan.fullday.cn/r/jike-dify-ai-agent-advanced-course-1553f115/)
+- **[AI与软件]** [《MCP 实战之道》（高强文）AI 智能体协议开发全格式电子书（EPUB + PDF + AZW3 + MOBI） (185 MB)](https://pan.fullday.cn/r/mcp-in-action-ai-agent-ebook-980edb67/)
+- **[电影纪录片]** [库布里克科幻丰碑《2001 太空漫游》(1968) 4K 蓝光原盘 REMUX（外挂中英双字） (77.1 GB)](https://pan.fullday.cn/r/2001-space-odyssey-1968-4k-remux-2e7a1254/)
+- **[电影纪录片]** [卡梅隆《阿凡达》(2009) 4K 蓝光原盘 REMUX 杜比视界加长版（国英双语·特效字幕） (64.9 GB)](https://pan.fullday.cn/r/avatar-2009-4k-remux-dv-extended-a92a2ba0/)
+- **[电影纪录片]** [周星驰经典电影全集 48 部超清修复收藏版（国粤双语中字） (107 GB)](https://pan.fullday.cn/r/stephen-chow-48-films-hd-restored-e36c67e9/)
+- **[电影纪录片]** [张艺谋经典电影作品 41 部高清典藏合集（红高粱/大红灯笼/活着/英雄/第二十条） (143 GB)](https://pan.fullday.cn/r/zhang-yimou-41-films-hd-collection-77d2222d/)
+- **[电影纪录片]** [豆瓣 9.7 治愈神剧《请回答 1988》全 20 集 4K 多版本珍藏合集（韩语中字） (171 GB)](https://pan.fullday.cn/r/reply-1988-2015-4k-complete-kr-e8c6bd05/)
+- **[电影纪录片]** [BBC 自然史诗纪录片《地球脉动》第三季 Planet Earth III (2023) 4K 全 8 集高清版 (61.1 GB)](https://pan.fullday.cn/r/bbc-planet-earth-s3-2023-4k-complete-369603b3/)
+- **[电影纪录片]** [BBC 植物奇观纪录片《绿色星球》The Green Planet (2022) 4K UHD HDR 杜比全景声全集 (48.9 GB)](https://pan.fullday.cn/r/bbc-the-green-planet-2022-4k-hdr-04d85ed8/)
+- **[电影纪录片]** [豆瓣 9.7 天文科普神作《宇宙时空之旅》1–2 季全集（含 4K 未知世界） (65.3 GB)](https://pan.fullday.cn/r/cosmos-spacetime-odyssey-s1-s2-4k-d41c2713/)
+- **[电影纪录片]** [豆瓣 9.5 影史传奇纪录片《人生七年》Up Series 1–10 部完整合集（1080P 蓝光中字） (65.0 GB)](https://pan.fullday.cn/r/seven-up-series-1-10-bluray-doc-52c76f9e/)
+- **[动漫漫画]** [国漫巅峰《凡人修仙传》4K 高码率动画合集（第 1–177 集珍藏版） (180 GB)](https://pan.fullday.cn/r/mortals-journey-to-immortality-4k-an-4c5aefab/)
+- **[动漫漫画]** [神级漫改《进击的巨人》全系列动画收藏合集（TV 全季 + 剧场版 + OAD） (92.3 GB)](https://pan.fullday.cn/r/attack-on-titan-complete-anime-oad-64c9de3f/)
+- **[动漫漫画]** [现象级日漫《鬼灭之刃》全系列动画终极合集（TV 1–5 部 + 剧场版 + 特别篇） (87.6 GB)](https://pan.fullday.cn/r/demon-slayer-complete-anime-boxset-70179b74/)
+- **[动漫漫画]** [《全职猎人》4K 终极典藏合集（1999 旧版 + 2011 新版 148 集 + 剧场版 + 原著漫画） (20.0 GB)](https://pan.fullday.cn/r/hunter-x-hunter-4k-ultimate-collecti-ec92f122/)
+- **[动漫漫画]** [国产科幻动漫巅峰《灵笼》第一季 + 第二季 (2025) 高清完整收藏合集 (80.6 GB)](https://pan.fullday.cn/r/ling-cage-incarnation-s1-s2-hd-b376dc24/)
+- **[电子书刊]** [国学大师《钱穆著作全集》三大权威版本珍藏合集（九州新校版 + 联经版 + 东大版） (5.03 GB)](https://pan.fullday.cn/r/qian-mu-complete-works-3-editions-ae4755be/)
+- **[电子书刊]** [中华书局点校本《资治通鉴》司马光编著·胡三省音注全套高清 PDF 典藏版 (364 MB)](https://pan.fullday.cn/r/zizhi-tongjian-zhonghua-book-pdf-8b28abef/)
+- **[电子书刊]** [《史记论著集成》全 20 卷文史研究权威典籍电子书合集（EPUB + AZW3） (409 MB)](https://pan.fullday.cn/r/shiji-collected-studies-20-vols-ed1ca402/)
+- **[电子书刊]** [日本推理天王《东野圭吾 59 本经典作品全集》精排合订本（EPUB） (17.9 MB)](https://pan.fullday.cn/r/keigo-higashino-59-novels-epub-af1a0e90/)
+- **[教程考证]** [SolidWorks 零基础自学 450 集全套视频教程 + 工程图与有限元仿真资料包 (24.6 GB)](https://pan.fullday.cn/r/solidworks-450-lessons-mechanical-co-52d7e1dd/)
+- **[教程考证]** [软考高级·信息系统项目管理师（高项）名师无忧班全套系统视频课与资料包 (73.2 GB)](https://pan.fullday.cn/r/ruankao-senior-pm-full-video-course-8e250ccc/)
+- **[教程考证]** [特许金融分析师 CFA 系统备考网课与全套讲义合集（前导 + 精讲 + 冲刺 · 951 文件） (58.7 GB)](https://pan.fullday.cn/r/cfa-exam-prep-courses-full-pack-7c575c2e/)
+- **[外语学习]** [上海外国语大学·顾悦教授《终极英语口语课》152 集完整高清系统视频教程 (10.9 GB)](https://pan.fullday.cn/r/sisu-guyue-ultimate-english-speaking-7145aff3/)
+- **[设计素材]** [Photoshop + AIGC 商业视觉设计从入门到实战完整视频教程（142 文件） (47.3 GB)](https://pan.fullday.cn/r/photoshop-aigc-commercial-design-cou-a19b8942/)
+- **[音乐有声]** [王菲历年经典音乐专辑无损珍藏大合集（FLAC + DSF 母带级 · 649 文件） (31.0 GB)](https://pan.fullday.cn/r/faye-wong-lossless-albums-flac-dsf-88322f9a/)
+
+---
 ## 2026-11-28 本期精选新增（+100 条 · 3.31 TB · 影视动漫与视频课扩容专场）
 
 > 完整今日新增归档页（含二级目录预览）：**[2026-11-28 每日精选汇总](https://pan.fullday.cn/daily/2026-11-28/)**

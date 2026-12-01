@@ -4,10 +4,11 @@
 [![Tech](https://img.shields.io/badge/AI%20%26%20Tech-pan--tech.fullday.cn-2563eb?style=flat-square)](https://pan-tech.fullday.cn/)
 [![Languages](https://img.shields.io/badge/Languages-pan--lang.fullday.cn-059669?style=flat-square)](https://pan-lang.fullday.cn/)
 [![Books](https://img.shields.io/badge/Books-pan--books.fullday.cn-b45309?style=flat-square)](https://pan-books.fullday.cn/)
+[![Media](https://img.shields.io/badge/Media-pan--media.fullday.cn-7c3aed?style=flat-square)](https://pan-media.fullday.cn/)
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（4,726 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（4,847 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -17,7 +18,39 @@
 
 <img src="./assets/wechat-group-qr.jpg" alt="stone的资源群微信二维码" width="240" />
 
-> 二维码有效期至 **2026-12-03**；如过期或群满 200 人，可添加微信号 `IsMasterLv`（备注「进群」或所需资源）拉群。
+> 二维码有效期至 **2026-12-03**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
+
+---
+
+## 2026-12-01 本期精选新增（+25 部热门高分双盘影视 · 941.5 GB · 夸克 + 迅雷双盘）
+
+> 结合抖音/小红书热搜与豆瓣 8.0–9.7 高分榜严选，全员配备夸克 + 迅雷双盘与 6 张原片截图预览：**[2026-12-01 每日精选汇总](https://pan.fullday.cn/daily/2026-12-01/)** · **[天天视听分馆](https://pan-media.fullday.cn/)**
+
+- **[电影纪录片]** [诺兰史诗大片《奥德赛》The Odyssey (2026) 4K UHD BluRay REMUX HDR10 原盘（内封简繁英双语字幕）（豆瓣 8.6 · 82.2 GB · 双盘）](https://pan.fullday.cn/r/the-odyssey-2026-4k-remux/)
+- **[电影纪录片]** [2026 华语口碑王《欢迎来龙餐馆》(2026) 4K 杜比视界 60帧 + HDR Vivid 双版本收藏（沈腾·蒋奇明）（豆瓣 8.7 · 49.3 GB · 双盘）](https://pan.fullday.cn/r/welcome-to-dragon-restaurant-2026-4k/)
+- **[电影纪录片]** [2026 硬核科幻神作《挽救计划》Project Hail Mary (2026) 4K 杜比视界 HDR + IMAX 多版本合集（中英双字）（豆瓣 8.6 · 87.4 GB · 双盘）](https://pan.fullday.cn/r/project-hail-mary-2026-4k-imax/)
+- **[电影纪录片]** [豆瓣 9.3 年度催泪黑马《给阿嬷的情书》(2026) 4K 60帧 HDR 高清收藏版（豆瓣 9.3 · 12.0 GB · 双盘）](https://pan.fullday.cn/r/letter-to-grandma-2026-4k-hdr/)
+- **[电影纪录片]** [影史现象级动画《哪吒之魔童闹海》(2025) 高码率完整正片收藏版（国语中字）（豆瓣 8.4 · 12.4 GB · 双盘）](https://pan.fullday.cn/r/ne-zha-2-2025-hd-collection/)
+- **[电影纪录片]** [迪士尼爆款续作《疯狂动物城 2》Zootopia 2 (2025) 4K UHD BluRay REMUX 杜比视界全景声原盘（豆瓣 8.3 · 49.4 GB · 双盘）](https://pan.fullday.cn/r/zootopia-2-2025-4k-remux-dv/)
+- **[动漫漫画]** [2026 国漫黑马电影《八仙！》(2026) 4K 60帧高码率 DTS 5.1 收藏版（内封简中）（豆瓣 8.2 · 20.7 GB · 双盘）](https://pan.fullday.cn/r/baxian-2026-4k-60fps-anime/)
+- **[电影纪录片]** [李沧东大师新作《可能的爱》Possible Love (2026) 4K 高码率杜比全景声收藏版（内封简繁中字）（豆瓣 8.6 · 23.8 GB · 双盘）](https://pan.fullday.cn/r/possible-love-2026-4k-atmos/)
+- **[电影纪录片]** [豆瓣 8.7 欧洲高口碑佳作《黑球》La bola negra (2026) 4K 2160p 高码率收藏版（豆瓣 8.7 · 19.1 GB · 双盘）](https://pan.fullday.cn/r/la-bola-negra-2026-4k/)
+- **[电影纪录片]** [2026 金棕榈高分电影《峡湾》Fjord (2026) 4K + 1080P 中英双字多版本收藏（豆瓣 8.0 · 23.4 GB · 双盘）](https://pan.fullday.cn/r/fjord-2026-4k-1080p/)
+- **[电影纪录片]** [Netflix 史诗终极季《怪奇物语》Stranger Things 第五季 (2025) 4K HDR 杜比视界全 8 集完结（内封简英双语特效字幕）（豆瓣 9.2 · 85.5 GB · 双盘）](https://pan.fullday.cn/r/stranger-things-s5-2025-4k-dv/)
+- **[电影纪录片]** [HBO 权游宇宙高分新剧《七王国的骑士》A Knight of the Seven Kingdoms 第一季 (2026) 4K HDR 杜比视界全 6 集完结（豆瓣 8.8 · 20.8 GB · 双盘）](https://pan.fullday.cn/r/a-knight-of-the-seven-kingdoms-s1-2026-4k/)
+- **[电影纪录片]** [豆瓣 9.4 现象级年度韩剧《苦尽柑来遇见你》When Life Gives You Tangerines (2025) 4K HDR 杜比视界全 16 集（简繁韩双语特效字幕）（豆瓣 9.4 · 133.9 GB · 双盘）](https://pan.fullday.cn/r/when-life-gives-you-tangerines-2025-4k/)
+- **[电影纪录片]** [漫威 2026 高分科幻美剧《幻视任务》Vision Quest 第一季 (2026) 4K 杜比视界全景声全 8 集（中英双语字幕）（豆瓣 8.6 · 36.0 GB · 双盘）](https://pan.fullday.cn/r/vision-quest-2026-4k-dv/)
+- **[电影纪录片]** [2026 硅谷律政高分美剧《库比蒂诺》Cupertino 第一季 (2026) 4K 杜比视界 HDR 8 集（内封中英双语字幕）（豆瓣 8.5 · 56.8 GB · 双盘）](https://pan.fullday.cn/r/cupertino-2026-4k-dv/)
+- **[电影纪录片]** [豆瓣 9.1 悬疑反转神剧《都是她的错》All Her Fault (2025) 1080P 全 8 集完结（高清中字）（豆瓣 9.1 · 6.2 GB · 双盘）](https://pan.fullday.cn/r/all-her-fault-2025-1080p/)
+- **[电影纪录片]** [《绝命毒师》主创科幻美剧《同乐者》Pluribus 第一季 (2025) 高清全 9 集完结（中英字幕）（豆瓣 8.2 · 31.9 GB · 双盘）](https://pan.fullday.cn/r/pluribus-s1-2025-hd/)
+- **[电影纪录片]** [BBC 科技惊悚英剧《真相捕捉》The Capture 第三季 (2026) 1080P 全 6 集完结（附中文字幕）（豆瓣 8.1 · 9.5 GB · 双盘）](https://pan.fullday.cn/r/the-capture-s3-2026-1080p/)
+- **[动漫漫画]** [2026 现象级日漫《JOJO 的奇妙冒险：飙马野郎》Steel Ball Run (2026) 1080P 英日双语（内封多国字幕·更至 11 集）（豆瓣 9.0 · 10.5 GB · 双盘）](https://pan.fullday.cn/r/jojo-steel-ball-run-2026-1080p/)
+- **[动漫漫画]** [高人气悬疑古风日漫《药屋少女的呢喃》第三季 (2026) 1080P 内封简繁中字（更至 9 集）（豆瓣 8.4 · 7.7 GB · 双盘）](https://pan.fullday.cn/r/the-apothecary-diaries-s3-2026-1080p/)
+- **[动漫漫画]** [2026 口碑黑马新番《穹庐下的魔女》天幕のジャードゥーガル (2026) 4K 2160P 超分全 12 集完结（简日双语字幕）（豆瓣 8.7 · 26.1 GB · 双盘）](https://pan.fullday.cn/r/jaadugar-witch-in-mongolia-2026-4k/)
+- **[电影纪录片]** [BBC 高分爆笑纪录片《扯淡电影史》Cunk on Cinema (2026) 4K HDR 全 6 集完结（内封简繁英字幕）（豆瓣 8.5 · 8.9 GB · 双盘）](https://pan.fullday.cn/r/cunk-on-cinema-2026-4k-hdr/)
+- **[电影纪录片]** [豆瓣 9.4 影史神作《楚门的世界》The Truman Show (1998) 4K UHD 蓝光 HDR 杜比全景声收藏版（国英三音轨·中英双字）（豆瓣 9.4 · 25.5 GB · 双盘）](https://pan.fullday.cn/r/the-truman-show-1998-4k-uhd/)
+- **[电影纪录片]** [华语影史第一《霸王别姬》(1993) 4K UHD 蓝光原盘 REMUX 杜比视界 HDR 典藏版（DTS-HD MA 5.1）（豆瓣 9.6 · 79.5 GB · 双盘）](https://pan.fullday.cn/r/farewell-my-concubine-1993-4k-remux/)
+- **[电影纪录片]** [豆瓣 9.7 日剧天花板《白色巨塔》Shiroi Kyoto (2003) 全 21 集高清典藏版（日语中字 MKV）（豆瓣 9.7 · 23.0 GB · 双盘）](https://pan.fullday.cn/r/shiroi-kyoto-2003-complete-21ep/)
 
 ---
 

@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（4,847 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（4,965 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -22,6 +22,46 @@
 
 ---
 
+## 2026-12-02 本期精选新增（+34 条 · 543 GB · 夸克 + 百度双盘全免费）
+
+> 本期新增 15 条夸克网盘 + 19 条百度网盘全免费资源，涵盖 AI 工具/生图/视频剪辑课、寒霜破甲 2.0.2（支持 WorkBuddy）、万维钢《AI 前沿》、牛津书虫 1-6 级全集、北京版小学数学 1-6 年级空中课堂与知乎 3300+ 知识问答：**[2026-12-02 每日精选汇总](https://pan.fullday.cn/daily/2026-12-02/)** · **[天天技库](https://pan-tech.fullday.cn/)** · **[天天语库](https://pan-lang.fullday.cn/)**
+
+- **[AI与软件]** [PDF 水印添加与去除工具 v3.1.2（批量加去水印实用软件） (97.3 MB · 夸克)](https://pan.fullday.cn/r/pdf-watermark-tool-v312/)
+- **[AI与软件]** [AI 生图课程：零基础精通 AI 图像生成实战教程（23 讲图文指南） (61.5 MB · 夸克)](https://pan.fullday.cn/r/ai-image-generation-zero-to-pro-pdf/)
+- **[电子资料]** [传统道家养生文献《金丹大道完整功法》整理文档 (253 KB · 夸克)](https://pan.fullday.cn/r/jindan-dadao-traditional-text-doc/)
+- **[音乐有声]** [陈果幸福哲学《换个活法》音频全集（31 讲 MP3） (287 MB · 夸克)](https://pan.fullday.cn/r/chen-guo-happiness-philosophy-audio/)
+- **[电子资料]** [全国进货渠道与批发供应链资源大全（PDF 整理版） (3.49 MB · 夸克)](https://pan.fullday.cn/r/china-wholesale-supply-chain-guide/)
+- **[电子书刊]** [《人生开挂手册》精选深度长文合集（90 篇 PDF） (64.4 MB · 夸克)](https://pan.fullday.cn/r/life-upgrade-handbook-90-articles-pdf/)
+- **[电子资料]** [认知提升必备：知乎高赞知识类问答精选合集（3300+ 篇 · 12 GB） (12.0 GB · 夸克)](https://pan.fullday.cn/r/zhihu-knowledge-qa-3300-collection/)
+- **[AI与软件]** [万维钢《AI 前沿》完结专栏（音频 MP3 + 完整讲义 PDF） (190 MB · 夸克)](https://pan.fullday.cn/r/wan-weigang-ai-frontier-complete/)
+- **[电子资料]** [销售成交话术模板实战库（各行业销售/推销成交话术合集） (569 MB · 夸克)](https://pan.fullday.cn/r/sales-closing-scripts-templates-pack/)
+- **[教程考证]** [沈祖芸《初中生家长必修课》完整专栏（音频 MP3 + 讲义 PDF） (123 MB · 夸克)](https://pan.fullday.cn/r/shen-zuyun-middle-school-parenting/)
+- **[教程考证]** [小学数学北京版·北京空中课堂 1-6 年级上下册全套（课件/教案/习题/任务单） (5.52 GB · 夸克)](https://pan.fullday.cn/r/beijing-primary-math-grade1-6-full/)
+- **[AI与软件]** [寒霜破甲 2.0.2（AI 桌面客户端提示词/记忆配置工具，支持 WorkBuddy） (344 MB · 夸克)](https://pan.fullday.cn/r/hanshuang-pojia-v202-workbuddy-tool/)
+- **[AI与软件]** [谷歌地球 Pro v7.3 专业版 + 奥维互动地图 + Google Play 工具合集 (2.70 GB · 夸克)](https://pan.fullday.cn/r/google-earth-pro-v73-ovitalmap-pack/)
+- **[教程考证]** [公众号流量主减脂赛道实战课：轻运营从 0 到 1 全流程讲解 (362 MB · 百度)](https://pan.fullday.cn/r/wechat-oa-fat-loss-traffic-course/)
+- **[AI与软件]** [小红书 PPT & AI 课件变现实战课：双店自然流爆单案例与 AI 批量制作 (19.8 GB · 百度)](https://pan.fullday.cn/r/xhs-ppt-ai-courseware-monetization/)
+- **[AI与软件]** [小红书学科课件变现实战课：从 0 到 1 打造 AI 虚拟产品 SOP (1.13 GB · 百度)](https://pan.fullday.cn/r/xhs-subject-courseware-ai-virtual-sop/)
+- **[设计素材]** [地理赛道 TikTok 中视频 3D 地图动画实战课（含 AE2023 与去黑底插件） (468 GB · 百度)](https://pan.fullday.cn/r/tiktok-3d-map-animation-ae-course/)
+- **[AI与软件]** [AIGC 短视频全流程实战课：从 AI 内容创作到商业变现 (875 MB · 百度)](https://pan.fullday.cn/r/aigc-short-video-full-workflow-course/)
+- **[教程考证]** [拼多多虚拟资料变现实战玩法：资料售卖与网盘拉新双路径指南 (5.07 GB · 百度)](https://pan.fullday.cn/r/pdd-virtual-goods-pan-growth-course/)
+- **[电子资料]** [得到精选深度文章：《同样努力工作，为什么有的人积累财富快？》 (711 KB · 百度)](https://pan.fullday.cn/r/dedao-article-wealth-accumulation-pdf/)
+- **[AI与软件]** [【无水印】AI 视频剪辑与拍摄实操全套课（七大板块 · 14.5 GB） (14.5 GB · 百度)](https://pan.fullday.cn/r/ai-video-editing-shooting-7-modules/)
+- **[教程考证]** [头条短视频批量制作与分发运营实操教程 (924 MB · 百度)](https://pan.fullday.cn/r/toutiao-video-batch-operation-course/)
+- **[AI与软件]** [AI 写作商单技巧实战营 SOP：提示词搭建、稿件去 AI 味与接单交付 (213 KB · 百度)](https://pan.fullday.cn/r/ai-writing-commercial-orders-sop/)
+- **[教程考证]** [闲鱼虚拟商品变现与网盘拉新实战课（含配套采集工具） (671 MB · 百度)](https://pan.fullday.cn/r/xianyu-virtual-goods-pan-course/)
+- **[电子资料]** [深度精选文章：《搬家，真的能给孩子“改命”吗》 (378 KB · 百度)](https://pan.fullday.cn/r/article-moving-house-child-education/)
+- **[电子资料]** [陈俏俏新版直播运营全套拆解资料（互动话术/PK 娱乐/礼物节奏/BGM 文档） (3.25 MB · 百度)](https://pan.fullday.cn/r/chen-qiaoqiao-live-streaming-scripts/)
+- **[AI与软件]** [2026 全新 AI 中式巨物美学创作教程（东方宋韵国风与古风田园诗意视觉） (546 MB · 百度)](https://pan.fullday.cn/r/2026-ai-chinese-megastructure-art/)
+- **[电子书刊]** [《阿尔法之路》男生成长与脱单社交指南（高清 PDF） (11.3 MB · 夸克)](https://pan.fullday.cn/r/the-way-of-alpha-dating-growth-pdf/)
+- **[电子资料]** [社会认知精选长文：《真正的坏人都是西装革履的》 (368 KB · 百度)](https://pan.fullday.cn/r/article-social-cognition-insight/)
+- **[外语学习]** [《牛津书虫系列》1-6 级全套完整合集（PDF 电子书 + 配套音频 · 3000+ 文件） (6.58 GB · 夸克)](https://pan.fullday.cn/r/oxford-bookworms-level-1-6-complete/)
+- **[教程考证]** [赵然《关系经营系统 19 天特训营》完整课程（职场/亲密/家庭关系反内耗） (812 MB · 百度)](https://pan.fullday.cn/r/zhao-ran-relationship-19days-camp/)
+- **[电子资料]** [商业与职场进阶长文：《怎么才能当上老板和老总？掌控金钱与权力的真相》 (9.98 MB · 百度)](https://pan.fullday.cn/r/article-leadership-wealth-power-truth/)
+- **[AI与软件]** [小红书 AI 虚拟产品之环创赛道从零到成交全链路实战课 (1.25 GB · 百度)](https://pan.fullday.cn/r/xhs-ai-virtual-env-design-course/)
+- **[教程考证]** [微信视频号反观点两性情感类短视频运营实战课 (202 MB · 百度)](https://pan.fullday.cn/r/wechat-channels-emotion-video-course/)
+
+---
 ## 2026-12-01 本期精选新增（+25 部热门高分双盘影视 · 941.5 GB · 夸克 + 迅雷双盘）
 
 > 结合抖音/小红书热搜与豆瓣 8.0–9.7 高分榜严选，全员配备夸克 + 迅雷双盘与 6 张原片截图预览：**[2026-12-01 每日精选汇总](https://pan.fullday.cn/daily/2026-12-01/)** · **[天天视听分馆](https://pan-media.fullday.cn/)**

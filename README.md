@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（4,954 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,010 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -21,6 +21,67 @@
 > 二维码有效期至 **2026-12-03**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
 
 ---
+
+## 2026-12-02 晚间百度热词交叉精选增补（+56 条 · 962.0 GB · 全站突破 5,010 条）
+
+> 基于 2026-12-02 今日百度全频道热搜/小说12子榜/电影榜/实时下拉词 × 收集资源池交叉权重筛选，纯夸克 + 迅雷双盘（0 百度链，51 条免费 + 5 条 ¥0.30 旗舰，13 部 4K 影视/纪录片/国漫全配 COS 海报与 6 张原片截图）：**[2026-12-02 每日汇总（共 79 条）](https://pan.fullday.cn/daily/2026-12-02/)** · **[天天视听](https://pan-media.fullday.cn/)** · **[天天技库](https://pan-tech.fullday.cn/)** · **[天天书单](https://pan-books.fullday.cn/)**
+
+- **[电子书刊]** [历年巴菲特股东大会纪要与致股东的信完整典藏合集（312 文件） (297.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/buffett-shareholder-letters-meetings-archive/)
+- **[AI与软件]** [华为鸿蒙 HarmonyOS NEXT 星河版从入门到实战全套系统课程 (12.06 GB · 夸克 · 免费)](https://pan.fullday.cn/r/huawei-harmonyos-next-full-course/)
+- **[AI与软件]** [Flutter 3.x + 鸿蒙 OS 仿京东商城跨端项目实战视频教程（147 讲完结） (18.02 GB · 夸克 · 免费)](https://pan.fullday.cn/r/flutter3-harmonyos-jd-mall-course/)
+- **[AI与软件]** [字节跳动 Trae AI 编程工具完整合集（国内版 + 国际版安装包） (1.01 GB · 夸克 · 免费)](https://pan.fullday.cn/r/bytedance-trae-ai-coding-ide-pack/)
+- **[AI与软件]** [WorkBuddy 全能实战课：AI 自动化办公与个人智能体搭建教程 (1.47 GB · 夸克 · 免费)](https://pan.fullday.cn/r/workbuddy-all-in-one-ai-automation-course/)
+- **[AI与软件]** [小白从零上手腾讯 WorkBuddy 多场景 AI 办公实战教程（37 文件） (1.23 GB · 夸克 · 免费)](https://pan.fullday.cn/r/workbuddy-beginner-multi-scene-course/)
+- **[AI与软件]** [WorkBuddy 财务自动化实战课：用 AI 智能体大幅提升财务办公效率 (1.70 GB · 夸克 · 免费)](https://pan.fullday.cn/r/workbuddy-finance-automation-course/)
+- **[AI与软件]** [2026 年企业级 AI 智能体商业演进十大趋势洞察报告（高金智库 PDF） (8.2 MB · 夸克 · 免费)](https://pan.fullday.cn/r/2026-enterprise-ai-agent-trends-report-pdf/)
+- **[AI与软件]** [开源全能 PDF 处理神器（格式转换 + 合并拆分 + OCR + AI 总结翻译） (215.6 MB · 夸克 · 免费)](https://pan.fullday.cn/r/open-source-all-in-one-pdf-ocr-ai-tool/)
+- **[AI与软件]** [开源离线全能效率工具箱（PDF + 图片 + 音视频 + 文本一站搞定） (83.2 MB · 夸克 · 免费)](https://pan.fullday.cn/r/open-source-offline-all-in-one-toolbox/)
+- **[AI与软件]** [全自动 AI 短视频工厂：n8n 自动化工作流搭建与变现实战教程 (779.7 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ai-short-video-factory-n8n-workflow/)
+- **[AI与软件]** [DeepSeek + 飞书多维表格批量数据处理与自动化创建实战教程 (239.4 MB · 夸克 · 免费)](https://pan.fullday.cn/r/deepseek-feishu-bitable-automation-course/)
+- **[AI与软件]** [Coze 扣子工作流一键生成中医养生科普短视频实战教程 (381.4 MB · 夸克 · 免费)](https://pan.fullday.cn/r/coze-workflow-tcm-health-short-video/)
+- **[电子资料]** [2026 年终工作总结与企业商务年会开门红汇报 PPT 模板 232 套合集 (3.89 GB · 夸克 · 免费)](https://pan.fullday.cn/r/2026-year-end-summary-annual-meeting-ppt-232/)
+- **[电子资料]** [500 套职场商务、年终述职与工作总结通用 PPT 模板精品合集 (3.19 GB · 夸克 · 免费)](https://pan.fullday.cn/r/500-business-work-summary-ppt-templates/)
+- **[电子资料]** [企业年会盛典、颁奖典礼与年终工作总结 PPT 模板素材大全（881 文件） (16.99 GB · 夸克 · 免费)](https://pan.fullday.cn/r/enterprise-annual-gala-ppt-templates-pack/)
+- **[教程考证]** [考研 408 计算机学科专业基础历年真题与冲刺备考资料合集 (227.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/kaoyan-408-cs-past-exams-study-pack/)
+- **[教程考证]** [2027 考研管理类联考综合能力（管综）高清扫描教材与习题全套 (3.25 GB · 夸克 · 免费)](https://pan.fullday.cn/r/2027-kaoyan-guanzong-scanned-textbooks/)
+- **[教程考证]** [2026 小学 1–6 年级必背古诗词全套（思维导图视频 + 默写填空练习） (3.04 GB · 夸克 · 免费)](https://pan.fullday.cn/r/2026-primary-school-ancient-poems-pack/)
+- **[教程考证]** [初中全科动画同步教学课程一站式珍藏合集（语数英物化生政史地 · 8,446 文件） (114.60 GB · 夸克 · ¥0.30)](https://pan.fullday.cn/r/junior-high-all-subjects-animated-courses-115g/)
+- **[教程考证]** [学而思 KIDS 学堂《好奇实验室》少儿科学启蒙趣味视频课（66 文件） (1.00 GB · 夸克 · 免费)](https://pan.fullday.cn/r/xueersi-kids-curious-lab-science-course/)
+- **[教程考证]** [教师资格证考前必背：初中各科核心考点背诵笔记与答题模板 (737.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ntce-junior-high-exam-notes-templates/)
+- **[教程考证]** [教师资格证考前必背：高中各科核心考点背诵笔记与答题模板 (578.9 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ntce-senior-high-exam-notes-templates/)
+- **[教程考证]** [一级建造师《市政 + 建筑》全彩图文精讲实务教材（高清 PDF） (345.3 MB · 夸克 · 免费)](https://pan.fullday.cn/r/first-class-constructor-municipal-building-color-pdf/)
+- **[电子书刊]** [豆瓣读书 TOP400 经典高分书单全套电子书珍藏合集（368 文件） (1.14 GB · 夸克 · 免费)](https://pan.fullday.cn/r/douban-books-top400-classic-collection/)
+- **[电子书刊]** [《诡秘之主》爱潜水的乌贼 精校完整全本奇幻小说（TXT 电子书） (13.6 MB · 夸克 · 免费)](https://pan.fullday.cn/r/lord-of-mysteries-complete-novel-txt/)
+- **[电子书刊]** [《全职高手》蝴蝶蓝 精校完整全本经典电竞小说（TXT 电子书） (10.6 MB · 夸克 · 免费)](https://pan.fullday.cn/r/the-kings-avatar-complete-novel-txt/)
+- **[电子书刊]** [《惊悚乐园》三天两觉 精校完整全本含番外（TXT 电子书） (9.8 MB · 夸克 · 免费)](https://pan.fullday.cn/r/thriller-paradise-complete-novel-txt/)
+- **[电子书刊]** [《明末边军一小兵》老白牛 完整全本历史小说（MOBI 电子书） (17.4 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ming-border-soldier-complete-novel-mobi/)
+- **[电子书刊]** [《兰香缘》禾晏山 精校完整全本古言小说（TXT 电子书） (2.3 MB · 夸克 · 免费)](https://pan.fullday.cn/r/lan-xiang-yuan-complete-novel-txt/)
+- **[电子书刊]** [《紫禁城的荣光：明清全史》全格式精排历史电子书（PDF/EPUB/MOBI/AZW3） (24.2 MB · 夸克 · 免费)](https://pan.fullday.cn/r/glory-of-forbidden-city-ming-qing-history/)
+- **[电子书刊]** [《图解国富论：大国崛起的财富之路》全格式高清图解经典电子书 (127.0 MB · 夸克 · 免费)](https://pan.fullday.cn/r/illustrated-wealth-of-nations-ebook/)
+- **[电子书刊]** [《毛选的底层逻辑：看透本质的思维框架》周鸿仙 高清电子书（PDF） (1.3 MB · 夸克 · 免费)](https://pan.fullday.cn/r/mao-selected-works-underlying-logic-pdf/)
+- **[音乐有声]** [《轮回乐园》7,445 集完结高清有声小说全集（主播：悦音涟漪） (24.30 GB · 夸克 · 免费)](https://pan.fullday.cn/r/reincarnation-paradise-audiobook-7445/)
+- **[音乐有声]** [《极品家丁》禹岩原著 580 集完结高清有声小说全集（张二狗演播） (5.29 GB · 夸克 · 免费)](https://pan.fullday.cn/r/jipin-jiading-audiobook-580-mp3/)
+- **[设计素材]** [HeiMa《Photoshop + AIGC 商业视觉设计从入门到实战》系统视频课（105 文件） (38.19 GB · 夸克 · 免费)](https://pan.fullday.cn/r/heima-photoshop-aigc-commercial-design-course/)
+- **[教程考证]** [小红书 IP 流量增长与商业模式变现全链路实战营课程（42 文件） (2.95 GB · 夸克 · 免费)](https://pan.fullday.cn/r/xiaohongshu-ip-traffic-monetization-camp/)
+- **[教程考证]** [游戏站出海 SEO 掘金从 0 到 1 实战课（选词 + 建站 + 收录 + 变现） (3.07 GB · 夸克 · 免费)](https://pan.fullday.cn/r/overseas-game-site-seo-monetization-course/)
+- **[教程考证]** [中小学（小学 + 初中 + 高中）各年级全科电子教材课本合集 (394.7 MB · 迅雷 · 免费)](https://pan.fullday.cn/r/k12-all-grades-electronic-textbooks-xunlei/)
+- **[设计素材]** [AutoCAD 工程图纸专用几千种标准 SHX 字体库大全（附安装教程） (1.17 GB · 迅雷 · 免费)](https://pan.fullday.cn/r/autocad-shx-fonts-complete-library-xunlei/)
+- **[教程考证]** [SolidWorks 钣金设计从入门到精通全套实战视频教程（13.0 GB） (13.04 GB · 迅雷 · 免费)](https://pan.fullday.cn/r/solidworks-sheet-metal-design-course-xunlei/)
+- **[设计素材]** [通用 3D 机械标准件模型库大全（适配 SolidWorks / Creo / UG NX） (6.26 GB · 迅雷 · 免费)](https://pan.fullday.cn/r/universal-3d-mechanical-standard-parts-library/)
+- **[电子资料]** [耶鲁大学 + 清华大学《重大断裂事故分析与断裂力学》讲义合集（可编辑 PPT） (76.7 MB · 迅雷 · 免费)](https://pan.fullday.cn/r/yale-tsinghua-fracture-mechanics-lectures-ppt/)
+- **[电影纪录片]** [2026 惊悚冒险新片《逃出绝命街》The End of Oak Street (2026) 4K DV HDR10+ 中字 (14.38 GB · 夸克 · ¥0.30)](https://pan.fullday.cn/r/the-end-of-oak-street-2026-4k-dv/)
+- **[电影纪录片]** [2026 科幻巨制美剧《银翼杀手2099》Blade Runner 2099 (2026) 4K 全 8 集完结（中英字幕） (30.78 GB · 夸克+迅雷 · ¥0.30)](https://pan.fullday.cn/r/blade-runner-2099-2026-4k-s1/)
+- **[电影纪录片]** [盖·里奇英剧《绅士们》第二季 The Gentlemen S2 (2026) 4K 超清全集（中英字幕） (94.00 GB · 夸克+迅雷 · ¥0.30)](https://pan.fullday.cn/r/the-gentlemen-s2-2026-4k/)
+- **[电影纪录片]** [凯拉·奈特莉高分谍战英剧《黑鸽》第二季 Black Doves S2 (2026) 4K 全集（中英字幕） (71.09 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/black-doves-s2-2026-4k/)
+- **[电影纪录片]** [豆瓣 8.5 悬疑英剧《护工不是人》第一季 (2026) 1080P 高清全 6 集完结 (3.18 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/hugong-bushiren-s1-2026-1080p/)
+- **[电影纪录片]** [黄石前传史诗美剧《1923》第 1–2 季全集 4K 高码率典藏版（中英字幕） (161.09 GB · 夸克+迅雷 · ¥0.30)](https://pan.fullday.cn/r/yellowstone-1923-s1-s2-4k-complete/)
+- **[电影纪录片]** [经典科幻冒险《侏罗纪公园 + 侏罗纪世界》全 6 部 4K HDR 蓝光国英双语合集 (146.67 GB · 夸克 · 免费)](https://pan.fullday.cn/r/jurassic-park-world-6-movies-4k-hdr/)
+- **[电影纪录片]** [央视大型人文地理航拍纪录片《航拍中国》第 1–4 季全 33 集高清收藏版 (40.47 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/aerial-china-s1-s4-complete-hd-doc/)
+- **[电影纪录片]** [豆瓣 9.3 影史神级无台词视觉纪录片《天地玄黄》Baraka (1992) 蓝光高清典藏版 (6.24 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/baraka-1992-bluray-documentary/)
+- **[动漫漫画]** [顶流奇幻悬疑国漫《诡秘之主》第一季 Lord of Mysteries 全 13 集完结高清版 (18.93 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/lord-of-mysteries-anime-s1-1080p/)
+- **[动漫漫画]** [热门武侠 3D 国漫《少年歌行之暗河传》第二季 4K 高清完整合集 (79.18 GB · 夸克 · 免费)](https://pan.fullday.cn/r/tales-of-dark-river-s2-4k-anime/)
+- **[动漫漫画]** [经典奇幻玄幻国漫《全职法师》第 1–6 季全 75 集完结高清收藏合集 (9.73 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/quanzhi-fashi-s1-s6-complete-anime/)
+- **[动漫漫画]** [末世科幻悬疑国漫《从红月开始》全 16 集完结 1080P 高清国语中字合集 (4.95 GB · 夸克 · 免费)](https://pan.fullday.cn/r/since-the-red-moon-appeared-anime-1080p/)
 
 ## 2026-12-02 本期精选新增（+23 条 · 30.1 GB · 夸克 + 迅雷双盘全免费）
 

@@ -24,7 +24,7 @@
 
 ## 2026-12-02 晚间百度热词交叉精选增补（+56 条 · 962.0 GB · 全站突破 5,010 条）
 
-> 基于 2026-12-02 今日百度全频道热搜/小说12子榜/电影榜/实时下拉词 × 收集资源池交叉权重筛选，纯夸克 + 迅雷双盘（0 百度链，46 条免费 + 9 部影视 ¥0.10 + 1 套 ¥0.30，13 部 4K 影视/纪录片/国漫全配 COS 海报与 6 张原片截图）：**[2026-12-02 每日汇总（共 79 条）](https://pan.fullday.cn/daily/2026-12-02/)** · **[天天视听](https://pan-media.fullday.cn/)** · **[天天技库](https://pan-tech.fullday.cn/)** · **[天天书单](https://pan-books.fullday.cn/)**
+> 基于 2026-12-02 今日百度全频道热搜/小说12子榜/电影榜/实时下拉词 × 收集资源池交叉权重筛选，纯夸克 + 迅雷双盘（0 百度链，全部 56 条 100% 免费直存，13 部 4K 影视/纪录片/国漫全配 COS 海报与 6 张原片截图）：**[2026-12-02 每日汇总（共 79 条）](https://pan.fullday.cn/daily/2026-12-02/)** · **[天天视听](https://pan-media.fullday.cn/)** · **[天天技库](https://pan-tech.fullday.cn/)** · **[天天书单](https://pan-books.fullday.cn/)**
 
 - **[电子书刊]** [历年巴菲特股东大会纪要与致股东的信完整典藏合集（312 文件） (297.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/buffett-shareholder-letters-meetings-archive/)
 - **[AI与软件]** [华为鸿蒙 HarmonyOS NEXT 星河版从入门到实战全套系统课程 (12.06 GB · 夸克 · 免费)](https://pan.fullday.cn/r/huawei-harmonyos-next-full-course/)
@@ -45,7 +45,7 @@
 - **[教程考证]** [考研 408 计算机学科专业基础历年真题与冲刺备考资料合集 (227.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/kaoyan-408-cs-past-exams-study-pack/)
 - **[教程考证]** [2027 考研管理类联考综合能力（管综）高清扫描教材与习题全套 (3.25 GB · 夸克 · 免费)](https://pan.fullday.cn/r/2027-kaoyan-guanzong-scanned-textbooks/)
 - **[教程考证]** [2026 小学 1–6 年级必背古诗词全套（思维导图视频 + 默写填空练习） (3.04 GB · 夸克 · 免费)](https://pan.fullday.cn/r/2026-primary-school-ancient-poems-pack/)
-- **[教程考证]** [初中全科动画同步教学课程一站式珍藏合集（语数英物化生政史地 · 8,446 文件） (114.60 GB · 夸克 · ¥0.30)](https://pan.fullday.cn/r/junior-high-all-subjects-animated-courses-115g/)
+- **[教程考证]** [初中全科动画同步教学课程一站式珍藏合集（语数英物化生政史地 · 8,446 文件） (114.60 GB · 夸克 · 免费)](https://pan.fullday.cn/r/junior-high-all-subjects-animated-courses-115g/)
 - **[教程考证]** [学而思 KIDS 学堂《好奇实验室》少儿科学启蒙趣味视频课（66 文件） (1.00 GB · 夸克 · 免费)](https://pan.fullday.cn/r/xueersi-kids-curious-lab-science-course/)
 - **[教程考证]** [教师资格证考前必背：初中各科核心考点背诵笔记与答题模板 (737.1 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ntce-junior-high-exam-notes-templates/)
 - **[教程考证]** [教师资格证考前必背：高中各科核心考点背诵笔记与答题模板 (578.9 MB · 夸克 · 免费)](https://pan.fullday.cn/r/ntce-senior-high-exam-notes-templates/)
@@ -69,15 +69,15 @@
 - **[教程考证]** [SolidWorks 钣金设计从入门到精通全套实战视频教程（13.0 GB） (13.04 GB · 迅雷 · 免费)](https://pan.fullday.cn/r/solidworks-sheet-metal-design-course-xunlei/)
 - **[设计素材]** [通用 3D 机械标准件模型库大全（适配 SolidWorks / Creo / UG NX） (6.26 GB · 迅雷 · 免费)](https://pan.fullday.cn/r/universal-3d-mechanical-standard-parts-library/)
 - **[电子资料]** [耶鲁大学 + 清华大学《重大断裂事故分析与断裂力学》讲义合集（可编辑 PPT） (76.7 MB · 迅雷 · 免费)](https://pan.fullday.cn/r/yale-tsinghua-fracture-mechanics-lectures-ppt/)
-- **[电影纪录片]** [2026 惊悚冒险新片《逃出绝命街》The End of Oak Street (2026) 4K DV HDR10+ 中字 (14.38 GB · 夸克 · ¥0.10)](https://pan.fullday.cn/r/the-end-of-oak-street-2026-4k-dv/)
-- **[电影纪录片]** [2026 科幻巨制美剧《银翼杀手2099》Blade Runner 2099 (2026) 4K 全 8 集完结（中英字幕） (30.78 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/blade-runner-2099-2026-4k-s1/)
-- **[电影纪录片]** [盖·里奇英剧《绅士们》第二季 The Gentlemen S2 (2026) 4K 超清全集（中英字幕） (94.00 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/the-gentlemen-s2-2026-4k/)
-- **[电影纪录片]** [凯拉·奈特莉高分谍战英剧《黑鸽》第二季 Black Doves S2 (2026) 4K 全集（中英字幕） (71.09 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/black-doves-s2-2026-4k/)
-- **[电影纪录片]** [豆瓣 8.5 悬疑英剧《护工不是人》第一季 (2026) 1080P 高清全 6 集完结 (3.18 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/hugong-bushiren-s1-2026-1080p/)
-- **[电影纪录片]** [黄石前传史诗美剧《1923》第 1–2 季全集 4K 高码率典藏版（中英字幕） (161.09 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/yellowstone-1923-s1-s2-4k-complete/)
-- **[电影纪录片]** [经典科幻冒险《侏罗纪公园 + 侏罗纪世界》全 6 部 4K HDR 蓝光国英双语合集 (146.67 GB · 夸克 · ¥0.10)](https://pan.fullday.cn/r/jurassic-park-world-6-movies-4k-hdr/)
-- **[电影纪录片]** [央视大型人文地理航拍纪录片《航拍中国》第 1–4 季全 33 集高清收藏版 (40.47 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/aerial-china-s1-s4-complete-hd-doc/)
-- **[电影纪录片]** [豆瓣 9.3 影史神级无台词视觉纪录片《天地玄黄》Baraka (1992) 蓝光高清典藏版 (6.24 GB · 夸克+迅雷 · ¥0.10)](https://pan.fullday.cn/r/baraka-1992-bluray-documentary/)
+- **[电影纪录片]** [2026 惊悚冒险新片《逃出绝命街》The End of Oak Street (2026) 4K DV HDR10+ 中字 (14.38 GB · 夸克 · 免费)](https://pan.fullday.cn/r/the-end-of-oak-street-2026-4k-dv/)
+- **[电影纪录片]** [2026 科幻巨制美剧《银翼杀手2099》Blade Runner 2099 (2026) 4K 全 8 集完结（中英字幕） (30.78 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/blade-runner-2099-2026-4k-s1/)
+- **[电影纪录片]** [盖·里奇英剧《绅士们》第二季 The Gentlemen S2 (2026) 4K 超清全集（中英字幕） (94.00 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/the-gentlemen-s2-2026-4k/)
+- **[电影纪录片]** [凯拉·奈特莉高分谍战英剧《黑鸽》第二季 Black Doves S2 (2026) 4K 全集（中英字幕） (71.09 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/black-doves-s2-2026-4k/)
+- **[电影纪录片]** [豆瓣 8.5 悬疑英剧《护工不是人》第一季 (2026) 1080P 高清全 6 集完结 (3.18 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/hugong-bushiren-s1-2026-1080p/)
+- **[电影纪录片]** [黄石前传史诗美剧《1923》第 1–2 季全集 4K 高码率典藏版（中英字幕） (161.09 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/yellowstone-1923-s1-s2-4k-complete/)
+- **[电影纪录片]** [经典科幻冒险《侏罗纪公园 + 侏罗纪世界》全 6 部 4K HDR 蓝光国英双语合集 (146.67 GB · 夸克 · 免费)](https://pan.fullday.cn/r/jurassic-park-world-6-movies-4k-hdr/)
+- **[电影纪录片]** [央视大型人文地理航拍纪录片《航拍中国》第 1–4 季全 33 集高清收藏版 (40.47 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/aerial-china-s1-s4-complete-hd-doc/)
+- **[电影纪录片]** [豆瓣 9.3 影史神级无台词视觉纪录片《天地玄黄》Baraka (1992) 蓝光高清典藏版 (6.24 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/baraka-1992-bluray-documentary/)
 - **[动漫漫画]** [顶流奇幻悬疑国漫《诡秘之主》第一季 Lord of Mysteries 全 13 集完结高清版 (18.93 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/lord-of-mysteries-anime-s1-1080p/)
 - **[动漫漫画]** [热门武侠 3D 国漫《少年歌行之暗河传》第二季 4K 高清完整合集 (79.18 GB · 夸克 · 免费)](https://pan.fullday.cn/r/tales-of-dark-river-s2-4k-anime/)
 - **[动漫漫画]** [经典奇幻玄幻国漫《全职法师》第 1–6 季全 75 集完结高清收藏合集 (9.73 GB · 夸克+迅雷 · 免费)](https://pan.fullday.cn/r/quanzhi-fashi-s1-s6-complete-anime/)

@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,010 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,111 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -21,6 +21,42 @@
 > 二维码有效期至 **2026-12-03**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
 
 ---
+
+## 2026-12-03 热门网络小说精校分章 TXT 全本专场（+31 部 · 4.4 万章 / 1.29 亿字 · 支持正文试读）
+
+> 覆盖百度小说热搜总榜、起点与番茄顶流完结/精校神作，全部按真实章节拆分为 **55–85 个独立 UTF-8 无乱码分章 TXT**，配官方书封、3 张实拍目录/排版截图与开篇 3 章正文试读预览，**100% 免费 · 夸克 + 迅雷双盘直存（0 百度链）**：**[热门小说专题页](https://pan.fullday.cn/topic/hot-novels-txt/)** · **[天天书单热搜分馆](https://pan-books.fullday.cn/guide/hot-novels/)** · **[2026-12-03 每日汇总](https://pan.fullday.cn/daily/2026-12-03/)**
+
+- **[灵异悬疑]** [《神秘复苏》佛前献花（1614 章 · 约 471 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/shenmi-fusu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/ca1a3b0fa0c9)
+- **[中式克苏鲁]** [《道诡异仙》狐尾的笔（1038 章 · 约 191 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/daogui-yixian-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/3047ecdeda26)
+- **[无限流悬疑]** [《十日终焉》杀虫队队员（1198 章 · 约 242 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/shiri-zhongyan-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/5a0eff08ff4a)
+- **[仙侠探案]** [《大奉打更人》卖报小郎君（919 章 · 约 332 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/dafeng-dagengren-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/c833a97bcc61)
+- **[古典仙侠]** [《凡人修仙传》忘语（2424 章 · 约 645 万字 · 87 分章文件 · 支持试读）](https://pan.fullday.cn/r/fanren-xiuxian-zhuan-split-txt/) · [夸克直链](https://pan.quark.cn/s/783a0d48c974)
+- **[仙侠江湖]** [《剑来》烽火戏诸侯（1094 章 · 约 967 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/jianlai-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/2e00aaf20317)
+- **[新派武侠]** [《雪中悍刀行》烽火戏诸侯（974 章 · 约 403 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/xuezhong-handaoxing-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/e944c698cefe)
+- **[东方玄幻]** [《斗破苍穹》天蚕土豆（1881 章 · 约 526 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/doupo-cangqiong-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/fca221f31266)
+- **[东方玄幻]** [《完美世界》辰东（2007 章 · 约 563 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/wanmei-shijie-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/68ca5965df11)
+- **[古典修真]** [《仙逆》耳根（1787 章 · 约 570 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/xianni-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/0e0f0b59e90e)
+- **[东方玄幻]** [《沧元图》我吃西红柿（757 章 · 约 163 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/cangyuantu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/905458b05c9e)
+- **[东方奇幻]** [《儒道至圣》永恒之火（3319 章 · 约 668 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/rudao-zhisheng-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/b4b1c2f51e89)
+- **[都市高武]** [《我在精神病院学斩神》三九音域（2025 章 · 约 362 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/zhanshen-novel-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/be63dd91c74d)
+- **[都市高武]** [《我不是戏神》三九音域（1651 章 · 约 294 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/wo-bushi-xishen-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/040cf2b6888f)
+- **[西方奇幻]** [《宿命之环》爱潜水的乌贼（1193 章 · 约 328 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/suming-zhihuan-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/001dfe351860)
+- **[科幻玄幻]** [《深空彼岸》辰东（655 章 · 约 456 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/shenkong-bian-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/14a557163532)
+- **[都市异能]** [《灵境行者》卖报小郎君（1049 章 · 约 323 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/lingjing-xingzhe-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/f11344761b4e)
+- **[末世悬疑]** [《从红月开始》黑山老鬼（894 章 · 约 257 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/cong-hongyue-kaishi-split-txt/) · [夸克直链](https://pan.quark.cn/s/54adc98d93e1)
+- **[赛博都市]** [《夜的命名术》会说话的肘子（997 章 · 约 344 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/ye-de-mingmingshu-split-txt/) · [夸克直链](https://pan.quark.cn/s/abf62ef5af43)
+- **[都市灵气]** [《大王饶命》会说话的肘子（1327 章 · 约 242 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/dawang-raoming-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/12ea198364b2)
+- **[都市高武]** [《全球高武》老鹰吃小鸡（1362 章 · 约 704 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/quanqiu-gaowu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/61a479aac770)
+- **[轻松修真]** [《一念永恒》耳根（1308 章 · 约 321 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/yinian-yongheng-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/13e5b49d27fe)
+- **[东方玄幻]** [《伏天氏》净无痕（2661 章 · 约 683 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/futianshi-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/c4bdc05e878a)
+- **[历史架空]** [《极品家丁》禹岩（683 章 · 约 254 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/jipin-jiading-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/8c1658d87801)
+- **[西幻种田]** [《放开那个女巫》二目（1489 章 · 约 287 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/fangkai-nage-nvwu-split-txt/) · [夸克直链](https://pan.quark.cn/s/2515cb18ae93)
+- **[科幻种田]** [《黎明之剑》远瞳（1594 章 · 约 564 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/liming-zhijian-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/3d9306a4dd77)
+- **[科幻进化]** [《吞噬星空》我吃西红柿（1403 章 · 约 433 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/tunshi-xingkong-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/36147bfc2eab)
+- **[古典仙侠]** [《玄鉴仙族》季越人（1176 章 · 约 366 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/xuanjian-xianzu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/116ffa975a92)
+- **[末世仙侠]** [《光阴之外》耳根（1335 章 · 约 412 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/guangyin-zhiwai-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/e51db7006f84)
+- **[东方玄幻]** [《万相之王》天蚕土豆（747 章 · 约 168 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wanxiang-zhiwang-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/f73da2639265)
+- **[东方玄幻]** [《圣墟》辰东（1664 章 · 约 524 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/shengxu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/86acf882acdc)
 
 ## 2026-12-02 晚间百度热词交叉精选增补（+56 条 · 962.0 GB · 全站突破 5,010 条）
 

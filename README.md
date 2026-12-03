@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,111 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,180 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -21,6 +21,80 @@
 > 二维码有效期至 **2026-12-03**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
 
 ---
+
+## 2026-12-04 第二批跨品类热榜小说精校分章 TXT 全本增补（+69 部 · 累计 100 部 / 3.39 亿字 / 6,563 分章文件）
+
+> 覆盖悬疑灵异推理、科幻机甲、历史权谋、都市医疗职场、仙侠玄幻、游戏奇幻与古风/现代言情七大热榜细分赛道，每部按真实章节拆分为 **37–82 个独立 UTF-8 分章 TXT**，全配官方书封、3 张实拍目录/排版截图与开篇正文试读，**100% 免费 · 夸克 + 迅雷双盘直存（0 百度链）**：**[100 部热门小说总专题](https://pan.fullday.cn/topic/hot-novels-txt/)** · **[2026-12-04 每日汇总](https://pan.fullday.cn/daily/2026-12-04/)** · **[天天书单热搜分馆](https://pan-books.fullday.cn/guide/hot-novels/)**
+
+- **[悬疑灵异]** [《我有一座冒险屋》我会修空调（1168 章 · 约 266 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wo-you-yizuo-maoxianwu-split-txt/) · [夸克直链](https://pan.quark.cn/s/0afaffc97ba4)
+- **[悬疑灵异]** [《深夜书屋》纯洁滴小龙（1133 章 · 约 318 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/shenye-shuwu-split-txt/) · [夸克直链](https://pan.quark.cn/s/b7b159c29430)
+- **[悬疑恐怖]** [《地狱公寓》黑色火种（496 章 · 约 184 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/diyu-gongyu-split-txt/) · [夸克直链](https://pan.quark.cn/s/f09ccdd56850)
+- **[无限流科幻]** [《无限恐怖》zhttty（756 章 · 约 231 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/wuxian-kongbu-split-txt/) · [夸克直链](https://pan.quark.cn/s/89ecae237a33)
+- **[末世科幻]** [《全球进化》咬狗（433 章 · 约 92 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/quanqiu-jinhua-split-txt/) · [夸克直链](https://pan.quark.cn/s/62858b2b812e)
+- **[无限流悬疑]** [《死亡万花筒》西子绪（141 章 · 约 70 万字 · 47 分章文件 · 支持试读）](https://pan.fullday.cn/r/siwang-wanhuatong-split-txt/) · [夸克直链](https://pan.quark.cn/s/f733214cfa18)
+- **[悬疑脑洞]** [《黑夜玩家》幼儿园一把手（35 章 · 约 72 万字 · 37 分章文件 · 支持试读）](https://pan.fullday.cn/r/heiye-wanjia-split-txt/) · [夸克直链](https://pan.quark.cn/s/30679a515eb7)
+- **[悬疑推理]** [《十宗罪》蜘蛛（276 章 · 约 63 万字 · 52 分章文件 · 支持试读）](https://pan.fullday.cn/r/shizongzui-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/3ea206c7b94b)
+- **[末世科幻]** [《长夜余火》爱潜水的乌贼（951 章 · 约 241 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/changye-yuhuo-split-txt/) · [夸克直链](https://pan.quark.cn/s/219f9519444d)
+- **[科幻轻小说]** [《异常生物见闻录》远瞳（1766 章 · 约 472 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/yichang-shengwu-jianwenlu-split-txt/) · [夸克直链](https://pan.quark.cn/s/15fc9c0b668e)
+- **[黑科技科幻]** [《学霸的黑科技系统》晨星LL（1642 章 · 约 398 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/xueba-heikeji-xitong-split-txt/) · [夸克直链](https://pan.quark.cn/s/ff301d7dcc77)
+- **[科幻脑洞]** [《希灵帝国》远瞳（1587 章 · 约 707 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/xiling-diguo-split-txt/) · [夸克直链](https://pan.quark.cn/s/e2718d9d4db4)
+- **[科幻游戏]** [《超神机械师》齐佩甲（1426 章 · 约 445 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/chaoshen-jixieshi-split-txt/) · [夸克直链](https://pan.quark.cn/s/d9ef3a94aa14)
+- **[科幻高武]** [《星门》老鹰吃小鸡（625 章 · 约 540 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/xingmen-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/e95806dc6ada)
+- **[星际机甲]** [《冒牌大英雄》七十二编（885 章 · 约 344 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/maopai-dayingxiong-split-txt/) · [夸克直链](https://pan.quark.cn/s/8b8592a1834b)
+- **[星际科幻]** [《小兵传奇》玄雨（234 章 · 约 175 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/xiaobing-chuanqi-split-txt/) · [夸克直链](https://pan.quark.cn/s/8898e9750a2d)
+- **[星际机甲]** [《师士传说》方想（598 章 · 约 181 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/shishi-chuanshuo-split-txt/) · [夸克直链](https://pan.quark.cn/s/18f45de9b2a5)
+- **[历史架空]** [《赘婿》愤怒的香蕉（1078 章 · 约 465 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/zhuixu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/ccd634e809f2)
+- **[科幻权谋]** [《间客》猫腻（947 章 · 约 302 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/jianke-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/78222fdcfd39)
+- **[东方玄幻]** [《将夜》猫腻（1108 章 · 约 332 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/jiangye-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/9aca5717d574)
+- **[东方奇幻]** [《择天记》猫腻（1181 章 · 约 274 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/zetianji-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/35fd82ac8f0a)
+- **[古典仙侠]** [《大道朝天》猫腻（1022 章 · 约 257 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/dadao-chaotian-split-txt/) · [夸克直链](https://pan.quark.cn/s/9888078c3bc4)
+- **[历史穿越]** [《唐砖》孑与2（1425 章 · 约 398 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/tangzhuan-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/46168bce984f)
+- **[历史穿越]** [《回到明朝当王爷》月关（344 章 · 约 248 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/huidao-mingchao-dang-wangye-split-txt/) · [夸克直链](https://pan.quark.cn/s/ae0ce772a2c6)
+- **[历史军事]** [《窃明》灰熊猫（310 章 · 约 120 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/qieming-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/4dd30042b71d)
+- **[历史军事]** [《晚明》柯山梦（571 章 · 约 200 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/wanming-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/201e472c84b2)
+- **[历史权谋]** [《宰执天下》cuslaa（271 章 · 约 292 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/zaizhi-tianxia-split-txt/) · [夸克直链](https://pan.quark.cn/s/5b36f8832de0)
+- **[历史科举]** [《寒门崛起》朱郎才尽（964 章 · 约 189 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/hanmen-jueqi-split-txt/) · [夸克直链](https://pan.quark.cn/s/fbfbf99cb04e)
+- **[都市重生]** [《我真没想重生啊》柳岸花又明（1072 章 · 约 262 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wo-zhen-meixiang-chongsheng-split-txt/) · [夸克直链](https://pan.quark.cn/s/f29114f3d783)
+- **[都市医疗]** [《大医凌然》志鸟村（1447 章 · 约 304 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/dayi-lingran-split-txt/) · [夸克直链](https://pan.quark.cn/s/3ccbf5e3ce41)
+- **[都市医疗]** [《手术直播间》真熊初墨（2916 章 · 约 538 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/shoushu-zhibojian-split-txt/) · [夸克直链](https://pan.quark.cn/s/3a161dfaf292)
+- **[都市高武]** [《万族之劫》老鹰吃小鸡（914 章 · 约 698 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/wanzu-zhijie-split-txt/) · [夸克直链](https://pan.quark.cn/s/7112ecef81e2)
+- **[都市修真]** [《修真聊天群》圣骑士的传说（2675 章 · 约 723 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/xiuzhen-liaotianqun-split-txt/) · [夸克直链](https://pan.quark.cn/s/b46f26e1a82e)
+- **[末世都市]** [《第一序列》会说话的肘子（16 章 · 约 223 万字 · 37 分章文件 · 支持试读）](https://pan.fullday.cn/r/diyi-xulie-split-txt/) · [夸克直链](https://pan.quark.cn/s/09f1d27dbc16)
+- **[都市工业]** [《大国重工》齐橙（915 章 · 约 254 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/daguo-zhonggong-split-txt/) · [夸克直链](https://pan.quark.cn/s/1a5941dd4f1d)
+- **[都市鉴宝]** [《黄金瞳》打眼（1179 章 · 约 360 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/huangjintong-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/1a35495da2d3)
+- **[都市娱乐]** [《文艺时代》睡觉会变白（828 章 · 约 213 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/wenyi-shidai-split-txt/) · [夸克直链](https://pan.quark.cn/s/1788558ecceb)
+- **[洪荒仙侠]** [《我师兄实在太稳健了》言归正传（731 章 · 约 311 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wo-shixiong-tai-wenjian-split-txt/) · [夸克直链](https://pan.quark.cn/s/870475751a56)
+- **[西方奇幻]** [《盘龙》我吃西红柿（771 章 · 约 245 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/panlong-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/eb573de6a648)
+- **[古典修真]** [《星辰变》我吃西红柿（680 章 · 约 223 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/xingchenbian-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/8d6cd5db0dee)
+- **[洪荒仙侠]** [《莽荒纪》我吃西红柿（1452 章 · 约 359 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/manghuangji-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/159bb99e3d0e)
+- **[东方玄幻]** [《雪鹰领主》我吃西红柿（1375 章 · 约 310 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/xueying-lingzhu-split-txt/) · [夸克直链](https://pan.quark.cn/s/19c5cba208d6)
+- **[武侠玄幻]** [《九鼎记》我吃西红柿（621 章 · 约 168 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/jiudingji-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/11cbef1d8cbb)
+- **[古典修真]** [《求魔》耳根（1155 章 · 约 396 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/qiumo-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/10b923cd834e)
+- **[古典仙侠]** [《我欲封天》耳根（1611 章 · 约 422 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/woyu-fengtian-split-txt/) · [夸克直链](https://pan.quark.cn/s/a46568bacc68)
+- **[东方玄幻]** [《武动乾坤》天蚕土豆（380 章 · 约 340 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wudong-qiankun-split-txt/) · [夸克直链](https://pan.quark.cn/s/5a5ed41e608b)
+- **[东方玄幻]** [《大主宰》天蚕土豆（1565 章 · 约 437 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/dazhuzai-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/d45f7cbfe768)
+- **[东方玄幻]** [《长生界》辰东（687 章 · 约 246 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/changshengjie-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/52f82e6b9502)
+- **[东方玄幻]** [《阳神》梦入神机（776 章 · 约 247 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/yangshen-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/a3d6032a7dda)
+- **[古典仙侠]** [《永生》梦入神机（1629 章 · 约 438 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/yongsheng-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/8f69b028318c)
+- **[洪荒仙侠]** [《佛本是道》梦入神机（460 章 · 约 168 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/foben-shidao-split-txt/) · [夸克直链](https://pan.quark.cn/s/df6ab58cb197)
+- **[东方玄幻]** [《绝世武神》净无痕（2501 章 · 约 601 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/jueshi-wushen-split-txt/) · [夸克直链](https://pan.quark.cn/s/98a7094e68df)
+- **[古典仙侠]** [《玄浑道章》误道者（2315 章 · 约 640 万字 · 77 分章文件 · 支持试读）](https://pan.fullday.cn/r/xuanhun-daozhang-split-txt/) · [夸克直链](https://pan.quark.cn/s/fe87b533ffbf)
+- **[古典仙侠]** [《择日飞升》宅猪（1028 章 · 约 377 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/zeri-feisheng-split-txt/) · [夸克直链](https://pan.quark.cn/s/e874d08c9fe5)
+- **[游戏异能]** [《我只想安静地打游戏》十二翼黑暗炽天使（1903 章 · 约 356 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/wo-zhixiang-anjing-dayouxi-split-txt/) · [夸克直链](https://pan.quark.cn/s/ebf545bcefc4)
+- **[网游电竞]** [《网游之近战法师》蝴蝶蓝（968 章 · 约 313 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/wangyou-jinzhan-fashi-split-txt/) · [夸克直链](https://pan.quark.cn/s/a7225c59b1a5)
+- **[西方奇幻]** [《奥术神座》爱潜水的乌贼（822 章 · 约 281 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/aoshu-shenzuo-split-txt/) · [夸克直链](https://pan.quark.cn/s/a905cf00802a)
+- **[都市魔法]** [《全职法师》乱（2457 章 · 约 514 万字 · 82 分章文件 · 支持试读）](https://pan.fullday.cn/r/quanzhi-fashi-novel-split-txt/) · [夸克直链](https://pan.quark.cn/s/3c74ba24a681)
+- **[东方玄幻]** [《一世之尊》爱潜水的乌贼（1398 章 · 约 381 万字 · 57 分章文件 · 支持试读）](https://pan.fullday.cn/r/yishi-zhizun-split-txt/) · [夸克直链](https://pan.quark.cn/s/3892fa5402da)
+- **[现代武侠]** [《武道宗师》爱潜水的乌贼（766 章 · 约 213 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/wudao-zongshi-split-txt/) · [夸克直链](https://pan.quark.cn/s/dabf97142090)
+- **[暗黑玄幻]** [《极道天魔》滚开（1214 章 · 约 340 万字 · 67 分章文件 · 支持试读）](https://pan.fullday.cn/r/jidao-tianmo-split-txt/) · [夸克直链](https://pan.quark.cn/s/d20524e9a2e9)
+- **[西方奇幻]** [《巫师世界》滚开（647 章 · 约 183 万字 · 62 分章文件 · 支持试读）](https://pan.fullday.cn/r/wushi-shijie-split-txt/) · [夸克直链](https://pan.quark.cn/s/0cc02ab6a750)
+- **[古风权谋]** [《琅琊榜》海宴（169 章 · 约 62 万字 · 47 分章文件 · 支持试读）](https://pan.fullday.cn/r/langyabang-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/f03663543696)
+- **[仙侠言情]** [《花千骨》Fresh果果（145 章 · 约 59 万字 · 47 分章文件 · 支持试读）](https://pan.fullday.cn/r/huaqiangu-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/f108e2898dc9)
+- **[现代言情]** [《偷偷藏不住》竹已（89 章 · 约 31 万字 · 47 分章文件 · 支持试读）](https://pan.fullday.cn/r/toutou-cangbuzhu-split-txt/) · [夸克直链](https://pan.quark.cn/s/362eb7824619)
+- **[古代言情]** [《重生之将门毒后》千山茶客（50 章 · 约 121 万字 · 52 分章文件 · 支持试读）](https://pan.fullday.cn/r/jiangmen-duhou-split-txt/) · [夸克直链](https://pan.quark.cn/s/646465201f35)
+- **[现代言情]** [《难哄》竹已（89 章 · 约 33 万字 · 47 分章文件 · 支持试读）](https://pan.fullday.cn/r/nanhong-complete-split-txt/) · [夸克直链](https://pan.quark.cn/s/a2dba53b91ec)
+- **[古风仙侠]** [《天官赐福》墨香铜臭（38 章 · 约 90 万字 · 40 分章文件 · 支持试读）](https://pan.fullday.cn/r/tianguan-cifu-split-txt/) · [夸克直链](https://pan.quark.cn/s/d9860e96a851)
+- **[都市商业]** [《亏成首富从游戏开始》青衫取醉（1646 章 · 约 471 万字 · 72 分章文件 · 支持试读）](https://pan.fullday.cn/r/kuicheng-shoufu-split-txt/) · [夸克直链](https://pan.quark.cn/s/f958b718a503)
 
 ## 2026-12-03 热门网络小说精校分章 TXT 全本专场（+31 部 · 4.4 万章 / 1.29 亿字 · 支持正文试读）
 

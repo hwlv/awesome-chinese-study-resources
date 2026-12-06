@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,180 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,300+ 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -19,6 +19,36 @@
 <img src="./assets/wechat-group-qr.jpg" alt="stone的资源群微信二维码" width="240" />
 
 > 二维码有效期至 **2026-12-11**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
+
+---
+
+## 2026-12-06 无损音乐精准分辑更新（+15 辑 · 抖音 11 月热歌 8 辑 + 林俊杰 FLAC 4 辑 + 周深纯人声 3 辑）
+
+> 全部 **100% 免费 · 夸克网盘独立分轨直存（免解压 / 零广告 / 无百度链，替代百度网盘免限速）**，适合车载 U 盘与手机本地曲库：**[无损音乐总专题（40 辑）](https://pan.fullday.cn/topic/hot-music-lossless/)** · **[2026-12-06 每日汇总](https://pan.fullday.cn/daily/2026-12-06/)** · **[天天视听分馆](https://pan-media.fullday.cn/)**
+
+### 抖音 2026 年 11 月热门流行歌曲细分 8 辑（拆自 [366 首完整总包 14.5 GB](https://pan.fullday.cn/r/2026-11-douyin-hot-songs-lossless-366/) · [总包夸克直链](https://pan.quark.cn/s/2fda463a3285)）
+
+- **[华语实力派]** [2026年11月抖音热歌分辑 · 华语天王天后与实力派无损精选（50首）（50 首 · 47 WAV + 3 MP3 · 2.50 GB）](https://pan.fullday.cn/r/2026-11-douyin-stars-classic-wav-pack/) · [夸克直链](https://pan.quark.cn/s/4103564f1f51)
+- **[新生代/说唱]** [2026年11月抖音热歌分辑 · 新生代偶像、说唱与潮流独立音乐（53首）（53 首 · 49 WAV + 4 MP3 · 2.42 GB）](https://pan.fullday.cn/r/2026-11-douyin-idol-rap-indie-pack/) · [夸克直链](https://pan.quark.cn/s/bd731a7be88c)
+- **[欧美/KPOP/BGM]** [2026年11月抖音热歌分辑 · 欧美日韩 K-POP、电音打跳与纯音乐 BGM（47首）（47 首 · 37 WAV + 10 MP3 · 1.76 GB）](https://pan.fullday.cn/r/2026-11-douyin-global-kpop-dj-bgm-pack/) · [夸克直链](https://pan.quark.cn/s/1039d666bf96)
+- **[国风/戏腔/民歌]** [2026年11月抖音热歌分辑 · 国风古风、戏腔与民族禅意无损精选（67首）（67 首 · 44 WAV + 23 MP3 · 2.29 GB）](https://pan.fullday.cn/r/2026-11-douyin-gufeng-opera-folk-pack/) · [夸克直链](https://pan.quark.cn/s/7f7f6dab073f)
+- **[烟嗓/人生感悟]** [2026年11月抖音热歌分辑 · 烟嗓大叔、草原江湖与人生感悟金曲（73首）（73 首 · 55 WAV + 18 MP3 · 2.90 GB）](https://pan.fullday.cn/r/2026-11-douyin-husky-vocal-life-pack/) · [夸克直链](https://pan.quark.cn/s/16dcf7ac68f0)
+- **[伤感情歌·上辑]** [2026年11月抖音热歌分辑 · 伤感情歌与高人气女声精选 · 上辑（37首）（37 首 · 20 WAV + 17 MP3 · 1.15 GB）](https://pan.fullday.cn/r/2026-11-douyin-emotional-love-vol1-pack/) · [夸克直链](https://pan.quark.cn/s/70a9058f5cae)
+- **[深夜治愈·下辑]** [2026年11月抖音热歌分辑 · 深夜治愈与走心情歌精选 · 下辑（38首）（38 首 · 27 WAV + 11 MP3 · 1.51 GB）](https://pan.fullday.cn/r/2026-11-douyin-emotional-love-vol2-pack/) · [夸克直链](https://pan.quark.cn/s/35b3ba3dd3fc)
+- **[轻量MP3速存]** [2026年11月抖音热门流行歌曲 · 轻量高音质 MP3 速存全辑（86首 · 694MB）（86 首 · 纯 MP3 · 694 MB）](https://pan.fullday.cn/r/2026-11-douyin-hot-songs-mp3-lite-86/) · [夸克直链](https://pan.quark.cn/s/46e3cdcde616)
+
+### 林俊杰 JJ Lin 无损 FLAC 专辑分辑（Vol.3–Vol.6 · 178 首零重复 · 6.11 GB）
+
+- **[林俊杰·第三辑]** [林俊杰 JJ Lin 经典专辑无损合集 · 第三辑：《乐行者》《西界》《JJ陆》《她说》（51首 FLAC）（51 首 · 全 FLAC · 1.43 GB · 乐行者/西界/JJ陆/她说）](https://pan.fullday.cn/r/jj-lin-classic-albums-vol3-51/) · [夸克直链](https://pan.quark.cn/s/fe4f1a9443cf)
+- **[林俊杰·第四辑]** [林俊杰 JJ Lin 金曲专辑无损合集 · 第四辑：《学不会》《因你而在》《新地球》（45首 FLAC）（45 首 · 44 FLAC + 1 M4A · 1.28 GB · 学不会/因你而在/新地球）](https://pan.fullday.cn/r/jj-lin-golden-albums-vol4-45/) · [夸克直链](https://pan.quark.cn/s/bf64772d9e9d)
+- **[林俊杰·第五辑]** [林俊杰 JJ Lin 演唱会与咖啡调调无损合集 · 第五辑：I AM 巡演 / 咖啡调调（44首 FLAC）（44 首 · 全 FLAC · 1.79 GB · I AM 巡演/咖啡调调 Vol.1–2）](https://pan.fullday.cn/r/jj-lin-live-coffee-vol5-44/) · [夸克直链](https://pan.quark.cn/s/4ef06d8a87e1)
+- **[林俊杰·第六辑]** [林俊杰 JJ Lin 重拾快乐与热门单曲无损合集 · 第六辑：含 JJ20 / 英文合作（38首 FLAC）（38 首 · 36 FLAC + 2 M4A · 1.61 GB · 重拾快乐/JJ20/英文合作）](https://pan.fullday.cn/r/jj-lin-new-singles-vol6-38/) · [夸克直链](https://pan.quark.cn/s/9f2318186f40)
+
+### 周深纯人声无损分辑（Vol.2–Vol.4 · 163 首零重复 · 4.61 GB · 已剔除伴奏）
+
+- **[周深·第二辑]** [周深高燃 Live 演唱会无损合集 · 第二辑：歌手当打之年 / 晚安明天见 / 声入现场（36首）（36 首 · 22 FLAC + 8 WAV + 6 MP3 · 1.09 GB · 晚安明天见/歌手当打之年/声入现场）](https://pan.fullday.cn/r/zhou-shen-live-concert-vol2-36/) · [夸克直链](https://pan.quark.cn/s/206724743250)
+- **[周深·第三辑]** [周深影视国风 OST 录音室无损合集 · 第三辑：2018–2021 热门单曲精选（66首 FLAC）（66 首 · 60 FLAC + 6 MP3 · 1.66 GB · 2018–2021 影视国风 OST）](https://pan.fullday.cn/r/zhou-shen-ost-singles-vol3-66/) · [夸克直链](https://pan.quark.cn/s/ae5dbccdefb2)
+- **[周深·第四辑]** [周深珍藏单曲与合作金曲无损合集 · 第四辑：高音质独立分轨精选（61首）（61 首 · 55 FLAC + 2 WAV + 4 MP3 · 1.86 GB · 珍藏单曲与合作金曲）](https://pan.fullday.cn/r/zhou-shen-rarities-singles-vol4-61/) · [夸克直链](https://pan.quark.cn/s/ec070c55ea29)
 
 ---
 

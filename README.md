@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,490+ 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,499 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -19,6 +19,16 @@
 <img src="./assets/wechat-group-qr.jpg" alt="stone的资源群微信二维码" width="240" />
 
 > 二维码有效期至 **2026-12-11**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
+
+---
+
+## 2026-12-07 2027 一级注册建筑师备考三件套增补（真题免费直存 + 487 GB 全科网课合集）
+
+> 覆盖 2027 一级注册建筑师新大纲全部 6 科（建筑设计、材料与构造、结构物理与设备、经济施工管理、设计前期与场地、建筑方案设计作图 CAD），**两套真题包 100% 免费夸克直存**：**[2026-12-07 每日汇总](https://pan.fullday.cn/daily/2026-12-07/)** · **[天天技库职业考证分馆](https://pan-tech.fullday.cn/guide/accounting-architecture/)**
+
+- **[建筑考证 · 免费]** [2026年5月一级二级注册建筑师考试真题及答案汇总（全科完整版 · 23 文件 / 16.16 MB）](https://pan.fullday.cn/r/2026-architect-exam-real-papers-answers/) · [夸克直链](https://pan.quark.cn/s/6110adafb571)
+- **[建筑考证 · 免费]** [一级注册建筑师历年真题章节版及模拟卷PDF合集（全6科+2025真题完整版 · 10 册 / 338.74 MB）](https://pan.fullday.cn/r/architect-past-papers-chapters-mock-pdf/) · [夸克直链](https://pan.quark.cn/s/999f56fbfe14)
+- **[建筑考证 · 全科旗舰]** [2027一级注册建筑师全科备考网课合集（2026全6科多机构精讲+超押+方案作图CAD · 5,113 文件 / 486.99 GB）](https://pan.fullday.cn/r/2027-architect-exam-full-courses-pack/)
 
 ---
 

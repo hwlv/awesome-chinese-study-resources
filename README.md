@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,300+ 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,490+ 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -19,6 +19,37 @@
 <img src="./assets/wechat-group-qr.jpg" alt="stone的资源群微信二维码" width="240" />
 
 > 二维码有效期至 **2026-12-11**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
+
+---
+
+## 2026-12-07 百度热词 × 站内搜索缺口交叉精选更新（+19 条 · 4K 漫威美剧 / 火旺国漫 / 缺口书单 / 汪苏泷 / ComfyUI）
+
+> 结合 2026-12-07 百度热搜与后台真实用户 0 结果缺口词交叉筛选，全部经过人工/脚本实时目录验活，**18 条免费 + 1 条 2026 稀缺 4K 新片**，本人夸克资源直存（替代百度网盘免限速，0 百度链）：**[2026-12-07 每日汇总](https://pan.fullday.cn/daily/2026-12-07/)** · **[全站检索](https://pan.fullday.cn/search/)** · **[天天视听分馆](https://pan-media.fullday.cn/)**
+
+### 影视美剧与热门动漫（11 部 · 全配 COS 官方海报 + 6 张实拍画质截图）
+
+- **[电影纪录片]** [漫威高分科幻悬疑美剧《旺达幻视》WandaVision (2021) 4K HDR 杜比全景声全 9 集完结（37.0 GB · 豆瓣 9.0）](https://pan.fullday.cn/r/wandavision-2021-4k-hdr-complete/) · [夸克直链](https://pan.quark.cn/s/af855cadf6df)
+- **[电影纪录片]** [漫威高分科幻美剧《洛基》Loki 第 1–2 季全 12 集完结收藏版（15.0 GB · 国英双语特效中英双字）](https://pan.fullday.cn/r/loki-s1-s2-complete-dual-audio/) · [夸克直链](https://pan.quark.cn/s/92d46e7a26dc)
+- **[电影纪录片]** [Netflix 爆款悬疑奇幻美剧《星期三》Wednesday 第二季 (2025) 高清全 8 集完结收藏版（14.2 GB）](https://pan.fullday.cn/r/wednesday-s2-2025-complete-hd/) · [夸克直链](https://pan.quark.cn/s/64219c3f4f68)
+- **[电影纪录片]** [2026 韩国犯罪动作新片《老千4：别西卜之歌》Tazza: The Song of Beelzebub (2026) 4K 2160P 高码率双版（30.9 GB）](https://pan.fullday.cn/r/tazza-4-song-of-beelzebub-2026-4k/)
+- **[电影纪录片]** [诺兰豆瓣 8.7 烧脑悬疑经典电影《记忆碎片》Memento (2000) BD1080P 国英双语中英双字（3.56 GB）](https://pan.fullday.cn/r/memento-2000-nolan-bd1080p/) · [夸克直链](https://pan.quark.cn/s/52a28ca6ed32)
+- **[电影纪录片]** [漫威科幻动作大片《毒液：最后一舞》Venom: The Last Dance (2024) 1080P 高清中字（2.26 GB）](https://pan.fullday.cn/r/venom-the-last-dance-2024-1080p/) · [夸克直链](https://pan.quark.cn/s/c17b4e353403)
+- **[电影纪录片]** [豆瓣 8.4 烧脑悬疑英剧《魔鬼时刻》The Devil's Hour 第一季 (2022) 全 6 集完结（13.5 GB）](https://pan.fullday.cn/r/the-devils-hour-s1-2022-1080p/) · [夸克直链](https://pan.quark.cn/s/aa70c7833616)
+- **[动漫漫画]** [2026 中式克苏鲁顶流国漫《火旺》（《道诡异仙》动画版）4K 臻彩高清收藏版（第 1–3 集 · 4.35 GB）](https://pan.fullday.cn/r/huowang-2026-4k-guoman-anime/) · [夸克直链](https://pan.quark.cn/s/9682d8ed572f)
+- **[动漫漫画]** [经典 3D 武侠国漫《秦时明月之沧海横流》第六季完结合集（1080P 中字高码率 · 25 集 · 11.9 GB）](https://pan.fullday.cn/r/qin-shimingyue-s6-canghai-hengliu-1080p/) · [夸克直链](https://pan.quark.cn/s/f9f12f0a25c5)
+- **[动漫漫画]** [高燃日漫剧场版《链锯人 剧场版：蕾塞篇（电锯人）》Chainsaw Man: Reze Arc (2025) 4K 特效字幕版（8.57 GB）](https://pan.fullday.cn/r/chainsaw-man-reze-arc-2025-4k/) · [夸克直链](https://pan.quark.cn/s/d2f661be621e)
+- **[动漫漫画]** [高口碑热血国漫《刺客伍六七 第五季：记忆碎片》(2024) 4K 60帧 全 10 集完结收藏版（11.9 GB）](https://pan.fullday.cn/r/scissor-seven-s5-memory-fragments-4k60/) · [夸克直链](https://pan.quark.cn/s/9c3cbca69fa4)
+
+### 缺口经典书刊、音乐合辑与 AI 实战课（8 套 · 100% 免费直存）
+
+- **[电子书刊]** [《斯坦福大学人生设计课》比尔·柏奈特 经典畅销全格式电子书（PDF + EPUB + MOBI · 10.0 MB）](https://pan.fullday.cn/r/designing-your-life-stanford-ebook/) · [夸克直链](https://pan.quark.cn/s/3d36d8e33081)
+- **[电子书刊]** [《要钱还是要生活》薇姬·罗宾 FIRE 财务自由经典全格式电子书（PDF + EPUB + AZW3 + MOBI · 16.7 MB）](https://pan.fullday.cn/r/your-money-or-your-life-ebook/) · [夸克直链](https://pan.quark.cn/s/170e784e789d)
+- **[电子书刊]** [《增长的本质：秩序的进化，从原子到经济》塞萨尔·伊达尔戈全格式电子书（PDF + EPUB + MOBI · 12.7 MB）](https://pan.fullday.cn/r/why-information-grows-ebook/) · [夸克直链](https://pan.quark.cn/s/d628f76d91e5)
+- **[电子书刊]** [肥志《如果历史是一群喵》1–5 册全彩漫画历史套装全格式电子书（431 MB）](https://pan.fullday.cn/r/if-history-were-cats-vol1-5-ebook/) · [夸克直链](https://pan.quark.cn/s/f161d905b997)
+- **[电子书刊]** [《意林》2008–2026 历年全套经典人文杂志珍藏合集（707 文件 · 19.8 GB）](https://pan.fullday.cn/r/yilin-magazine-2008-2026-archive/) · [夸克直链](https://pan.quark.cn/s/a587e40b6192)
+- **[音乐有声]** [汪苏泷经典歌曲与演唱会音乐全辑（304 首高音质 MP3 · 4.66 GB）](https://pan.fullday.cn/r/silence-wang-sulong-songs-304-mp3/) · [夸克直链](https://pan.quark.cn/s/03e9c15b2aed)
+- **[音乐有声]** [经典怀旧粤语老歌车载高音质精选合集（100 首 · 1.01 GB）](https://pan.fullday.cn/r/classic-cantonese-oldies-car-100-mp3/) · [夸克直链](https://pan.quark.cn/s/e76db091cd66)
+- **[AI与软件]** [LibLib ComfyUI + FLUX 商业工作流系列实战课（14 讲完整视频 + 课件 · 844 MB）](https://pan.fullday.cn/r/liblib-comfyui-flux-workflow-14-lessons/) · [夸克直链](https://pan.quark.cn/s/0e5f71b8fa50)
 
 ---
 

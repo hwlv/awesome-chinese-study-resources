@@ -8,7 +8,7 @@
 
 整理自用的中文技术电子书、AI 学习路线、外语词典/语法资料、人文社科书单与效率设计素材索引库。所有条目均带**二级文件目录预览**与直链归档，纯静态无广告弹窗，持续更新。
 
-> 总检索入口（5,499 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 总检索入口（5,522 条精选分类索引）：**[天天资源 pan.fullday.cn](https://pan.fullday.cn/search/)** · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 ---
 
@@ -19,6 +19,32 @@
 <img src="./assets/wechat-group-qr.jpg" alt="stone的资源群微信二维码" width="240" />
 
 > 二维码有效期至 **2026-12-11**（每 7 天定期更新，如过期可前往主站 [pan.fullday.cn](https://pan.fullday.cn/) 获取最新入群二维码）。
+
+---
+
+## 2026-12-09 2027 考研冲刺 × 12月四六级押题 × 热门动漫/2026新片/无损音乐更新（+14 条 · 全部免费直存）
+
+> 聚焦 2026 年 12 月英语四六级倒计时 3 天与 2027 考研初试倒计时 10 天冲刺窗口，搭配高人气少儿/经典动漫、2026 新片英美剧与无损热歌，**14 条全部 100% 免费本人夸克直存**（含 5 部迅雷双盘，替代百度网盘免限速）：**[2026-12-09 每日汇总](https://pan.fullday.cn/daily/2026-12-09/)** · **[全站检索](https://pan.fullday.cn/search/)** · **[天天语库](https://pan-lang.fullday.cn/)** · **[天天视听](https://pan-media.fullday.cn/)**
+
+### 2027 考研冲刺 & 2026.12 四六级押题（5 套）
+
+- **[2027考研 · 免费]** [2027 考研冲刺全科押题资料包：考前押题 + 核心考点 + 救命模板全收录（426 文件 / 27.3 GB）](https://pan.fullday.cn/r/2027-kaoyan-sprint-predictions-templates/) · [夸克直链](https://pan.quark.cn/s/d50c02eb6559)
+- **[2027考研 · 免费]** [2027 考研政治·腿姐（陆寓丰）全程班与冲刺讲义合集（101 文件 / 14.3 GB）](https://pan.fullday.cn/r/2027-kaoyan-politics-tuijie-course/) · [夸克直链](https://pan.quark.cn/s/b5077df04844)
+- **[2027考研 · 免费]** [2027 考研数学·新东方师大集训营系统精讲与强化冲刺合集（81 文件 / 26.5 GB）](https://pan.fullday.cn/r/2027-kaoyan-math-xdf-shida-bootcamp/) · [夸克直链](https://pan.quark.cn/s/989ecdbc1213)
+- **[2027考研 · 免费]** [2027 考研英语《作文主题词汇总》石雷鹏/王江涛考场核心词模板（PDF / 16 MB）](https://pan.fullday.cn/r/2027-kaoyan-english-writing-themes-pdf/) · [夸克直链](https://pan.quark.cn/s/3cce5dc0d2a8)
+- **[英语四六级 · 免费]** [2026 年 12 月大学英语四六级考前押题预测冲刺包（103 文件 · PDF+听力）](https://pan.fullday.cn/r/cet-4-6-2026-12-final-predictions-pack/) · [夸克直链](https://pan.quark.cn/s/90ba66c13393)
+
+### 热门动漫、2026 新片英美剧与无损音乐（9 套）
+
+- **[动漫漫画 · 免费]** [《小猪佩奇》Peppa Pig 全 1–10 季中英双语合集（中文全10季+英文1–7季 · 87.7 GB）](https://pan.fullday.cn/r/peppa-pig-s1-s10-bilingual-4k-1080p/) · [夸克直链](https://pan.quark.cn/s/57953b900205)
+- **[动漫漫画 · 双盘]** [《海绵宝宝：深海大冒险》(2026) 4K 动画大电影（18.6 GB）](https://pan.fullday.cn/r/spongebob-search-for-squarepants-2026-4k/) · [夸克直链](https://pan.quark.cn/s/b53f07ae6452)
+- **[动漫漫画 · 双盘]** [《猫和老鼠》Tom and Jerry 剧场版大电影系列合集（1992–2021 · 23.9 GB）](https://pan.fullday.cn/r/tom-and-jerry-movies-collection-hd/) · [夸克直链](https://pan.quark.cn/s/c9138a602a43)
+- **[动漫漫画 · 免费]** [《熊出没·奇幻空间》4K 2160P 高码率珍藏版（8.2 GB）](https://pan.fullday.cn/r/boonie-bears-fantastica-4k-2160p/) · [夸克直链](https://pan.quark.cn/s/9f61526a0034)
+- **[2026电影 · 双盘]** [《生化危机：爆发夜》(2026) 4K 正式版高清收藏（15.7 GB）](https://pan.fullday.cn/r/resident-evil-2026-4k-movie/) · [夸克直链](https://pan.quark.cn/s/99cd4300f589)
+- **[高分美剧 · 双盘]** [《大楼里只有谋杀》Only Murders in the Building 全 1–6 季 (2026) 4K 杜比合集（171 GB）](https://pan.fullday.cn/r/only-murders-in-the-building-s1-s6-4k/) · [夸克直链](https://pan.quark.cn/s/c8cb73f532e6)
+- **[悬疑英剧 · 免费]** [《斯特莱克探案集》Strike 全系列（含 2026《流动的墓碑》）4K 完整合集（143 GB）](https://pan.fullday.cn/r/strike-complete-series-2026-4k/) · [夸克直链](https://pan.quark.cn/s/b8ec339469db)
+- **[无损音乐 · 免费]** [B站播放量最高的 100 首神曲无损音乐精选合集（102 文件 · 6.10 GB）](https://pan.fullday.cn/r/bilibili-top-100-songs-lossless-pack/) · [夸克直链](https://pan.quark.cn/s/3644e7562912)
+- **[无损音乐 · 免费]** [群星《一人一首惊艳成名曲》2CD 发烧珍藏无损合集（WAV 分轨 · 1.26 GB）](https://pan.fullday.cn/r/chinese-classic-signature-songs-2cd-wav/) · [夸克直链](https://pan.quark.cn/s/1e39be94fc5e)
 
 ---
 
